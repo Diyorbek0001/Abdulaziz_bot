@@ -1,0 +1,2297 @@
+[
+  {
+    "question": "Xodim tashabbusi bo‘yicha ushlab qolishlarg  qaysi ushlanmalar kiradi?",
+    "right": "Ariza asosida",
+    "wrongs": [
+      "Jismoniy shaxslarning daromadiga solinadigan soliq",
+      "Yaroqsiz mahsulot uchun ushlanmalar",
+      "Alimentlar"
+    ]
+  },
+  {
+    "question": "Asosiy ishlab chiqarish xarajatlari qanday xarajatlar tarkibini o‘z ichiga oladi?",
+    "right": "tmz, mehnatga haq to‘lash xarajatlari, amortizatstya xarajatlari",
+    "wrongs": [
+      "Mehnatga haq to‘lash  xarajatlari, reklama xarajatlari, sotish xarajatlari",
+      "Moddiy xarajatlar, mehnatga haq to‘lash xarajatlari, bank xizmati uchun to‘lovlar,  amortizatstya xarajatlari",
+      "Moddiy xarajatlar, maʼmuriy xarajatlar, boshqaruv xarajatlari"
+    ]
+  },
+  {
+    "question": "Mahsulot ishlab chiqarish uchun yonilg‘i sarflandi.",
+    "right": "Dt 2010 kt 1030",
+    "wrongs": [
+      "Debet 1030 kredit 1010",
+      "Debet 2010 kredit 1010",
+      "Debet 1010 kredit 6010"
+    ]
+  },
+  {
+    "question": "Ishchilarning ish haqidan ijtimoiy soliq hisoblandi",
+    "right": "Dt 2010 kt 6520",
+    "wrongs": [
+      "Debet 6410. Kredit 6230",
+      "Debet 2010. Kredit 6710",
+      "Debet 6710. Kredit 6520"
+    ]
+  },
+  {
+    "question": "Xarajatlar tarkibi to‘g‘risidagi nizomga ko‘ra korxonada daromadlar nechta guruhga bo‘lingan?",
+    "right": "4ta guruh",
+    "wrongs": [
+      "6 ta guruhga bo‘lingan",
+      "3 ta guruhga bo‘lingan",
+      "1 ta guruhga bo‘lingan"
+    ]
+  },
+  {
+    "question": "Xususiy kapital to‘g‘risidagi hisobot nechanchi sonli shakl?",
+    "right": "5 sonli shakl",
+    "wrongs": [
+      "2-sonli shakl",
+      "1-sonli shakl",
+      "4-sonli shakl"
+    ]
+  },
+  {
+    "question": "Asosiy vositalarnng eskirishi hisobdan chiqarildi:",
+    "right": "Debet 0200 Kredit 9210",
+    "wrongs": [
+      "Debet 8510 kredit 9210",
+      "Debet 0200 kredit 8510",
+      "Debet 9210 kredit 0500"
+    ]
+  },
+  {
+    "question": "Mashina va uskunalarining boshlang‘ich qiymati hisobdan chiqarildi.",
+    "right": "Dt 9210 kt  0130",
+    "wrongs": [
+      "Debet 0130 kredit 9210",
+      "Debet 0230 kredit 9210",
+      "Debet 9210 kredit 1010"
+    ]
+  },
+  {
+    "question": "Asosiy vositalarni tugatishdan foyda olindi.",
+    "right": "Debet 9210 kredit 9310",
+    "wrongs": [
+      "Debet 9210 kredit 9320",
+      "Debet 9220 kredit 9310",
+      "Debet 9110 kredit 9010"
+    ]
+  },
+  {
+    "question": "Asosiy vositalarni tugatishdan zarar ko‘rildi.",
+    "right": "Debet 9430   kredit 9210",
+    "wrongs": [
+      "Debet 9430  kredit 9220",
+      "Debet 9110 kredit 9010",
+      "Debet 9210 kredit 9310"
+    ]
+  },
+  {
+    "question": "Asosiy vositalarni demontaj qilishda ishtirok etgan ishchilarga ish haqi hisoblandi.",
+    "right": "Debet 0820  kredit 6710",
+    "wrongs": [
+      "Debet 6710 kredit 9420",
+      "Debet 6710 kredit 9210",
+      "Debet 6710 kredit 9220"
+    ]
+  },
+  {
+    "question": "Brak maxsulotlarini ishlab chikarganligi uchun aybdor ishchi maxsulot kiymatini kassaga naqd pulda topshirdi",
+    "right": "Debet 5010 kredit 4790",
+    "wrongs": [
+      "Debet 5010 kredit 5910",
+      "Debet 5010 kredit 2610",
+      "Debet 5010 kredit 6710"
+    ]
+  },
+  {
+    "question": "Yordamchi ishlab chiqarishda foydalanayotgan nomoddiy aktivlarga eskirish hisoblandi.",
+    "right": "Debet 2310 kredit 0510",
+    "wrongs": [
+      "Debet 2010  kredit 0510",
+      "Debet 2510 kredit 0510",
+      "Debet 9430 kredit 0510"
+    ]
+  },
+  {
+    "question": "Nomoddiy aktivlarning dastlabki qiymati bu.",
+    "right": "Nomoddiy aktivlarning sotib olishdagi qiymati",
+    "wrongs": [
+      "Nomoddiy aktivlarning jamlangan eskirish summasi",
+      "Nomoddiy aktivlarning qoldiq qiymati plus qoldiq qiymati",
+      "Nomddiy aktivlarning qayta baholash summasi"
+    ]
+  },
+  {
+    "question": "Temir yo‘l transportida tarif koeffitsentlari nechta guruhga bo‘lingan?",
+    "right": "4 ta guruhga",
+    "wrongs": [
+      "Guruhlarga bo‘linmagan",
+      "2 ta guruhga",
+      "3 ta guruhga"
+    ]
+  },
+  {
+    "question": "Vaqtincha mehnatga qobilyatsizlik nafaqasi soliqqa tortiladimi?",
+    "right": "Daromad solog’iga tortiladi",
+    "wrongs": [
+      "Soliqqa tortilmaydi",
+      "50 % soliqqa tortiladi",
+      "4ta eng kam ish haqidan yuqorisi soliqqa tortiladi"
+    ]
+  },
+  {
+    "question": "Xodimlarning mehnat haqidan kasaba uyushmasiga ushlandi.",
+    "right": "Debet 6710  kredit 6500",
+    "wrongs": [
+      "Debet 6710  kredit 6410",
+      "Debet 6710 kredit 4220",
+      "Debet 6710 kredit 4210"
+    ]
+  },
+  {
+    "question": "Yuk vagonlarini joriy taʼmirlash uchun ombordan ehtiyot qism sarflandi.",
+    "right": "Debet 2010 kredit 1040",
+    "wrongs": [
+      "Debet 2810 kredit 1040",
+      "Debet 2010 kredit 1030",
+      "Debet 2610 kredit 1040"
+    ]
+  },
+  {
+    "question": "Ishlab chiqarishdan (tsexdan) tayyor mahsulot omborga qabul qilindi.",
+    "right": "Debet 2810  kredit 2010",
+    "wrongs": [
+      "Debet 2310 kredit 2810",
+      "Debet 2510 kredit 2810",
+      "Debet 2010 kredit 2810"
+    ]
+  },
+  {
+    "question": "Ishchi va xodimlarga mehnat haqi berish uchun hisoblashish hisobvarag‘idan “chek”ka asosan naqd pul kassaga olindi.",
+    "right": "Debet 5010 kredit 5110",
+    "wrongs": [
+      "Debet 5010 kredit 5520",
+      "Debet 5510 kredit 5110",
+      "Debet 6710 kredit 5010"
+    ]
+  },
+  {
+    "question": "Akkredetivdagi sarflanmagan mablag‘lar hisoblashish hisobvarag‘iga o‘tkazildi",
+    "right": "Debet 5110. Kredit 5510",
+    "wrongs": [
+      "Debet 5210. Kredit 5510",
+      "Debet 6010. Kredit 5110",
+      "Debet 5510. Kredit 5110"
+    ]
+  },
+  {
+    "question": "Pul xujjatlari kelib tushdi",
+    "right": "Debet 5110. Kredit 6010",
+    "wrongs": [
+      "Debet 5710. Kredit 6110",
+      "Debet 5810. Kredit 4010",
+      "Debet5910. Kredit 6010"
+    ]
+  },
+  {
+    "question": "Qaysi tashkilotlar mijoz topshirig‘isiz inkasso topshiriknomasi bo‘yicha so‘zsiz tartibda pul mablag‘lari hisobdan chiqarilishi mumkin?",
+    "right": "Solik, bojxona organlari,MIB",
+    "wrongs": [
+      "Mol etkazib beruvchilar",
+      "Solik, bojxona organlari",
+      "Xaridor korxonalar"
+    ]
+  },
+  {
+    "question": "Chet el firmalariga material uchun bo‘nak berildi",
+    "right": "Debet 4311. Kredit 5210",
+    "wrongs": [
+      "Debet 6320. Kredit 5220",
+      "Debet 4330. Kredit 5210",
+      "Debet 4510. Kredit 5210"
+    ]
+  },
+  {
+    "question": "Chet el mamlakat bankidan olingan qisqa muddatli kredit kirim qilindi.",
+    "right": "Dt 5210 kt  6810",
+    "wrongs": [
+      "Debet 5210. Kredit 6820",
+      "Debet 5510. Kredit 6810",
+      "Debet 5610. Kredit 6810"
+    ]
+  },
+  {
+    "question": "Eksportdan valyuta tushumi hisob raqamiga kirim qilindi.",
+    "right": "Debet 5110 Kredit 5210",
+    "wrongs": [
+      "Debet 4010. Kredit 5210",
+      "Debet 4010. Kredit 9010",
+      "Debet 5220. Kredit 6010"
+    ]
+  },
+  {
+    "question": "Chet el ta’sischilari ustav kapitaliga ulush sifatida dollarda pul kiritdi.",
+    "right": "Debet 5210. Kredit 6630",
+    "wrongs": [
+      "Debet 5210. Kredit 6620",
+      "Debet 5210. Kredit 6810",
+      "Debet 5210. Kredit 6620"
+    ]
+  },
+  {
+    "question": "Operativ ijara bo‘yicha olinadigan summa hisoblandi.",
+    "right": "Debet 4820. Kredit 9350",
+    "wrongs": [
+      "Debet 4840. Kredit 9350",
+      "Debet 4810. Kredit 9350",
+      "Debet 4830. Kredit 9350"
+    ]
+  },
+  {
+    "question": "Yaroqsiz maxsulotdan ko‘rilgan yo‘qotishlar aybdor shaxslar hisobiga hisobdan chiqarildi.",
+    "right": "Dt 4730 kt 5910",
+    "wrongs": [
+      "Debet 5910. Kredit 1010",
+      "Debet 4860. Kredit 2610",
+      "Debet4730. Kredit 1010"
+    ]
+  },
+  {
+    "question": "Materiallar qisqa muddatga qarzga olindi",
+    "right": "Debet 1010. Kredit 6820",
+    "wrongs": [
+      "Debet 1010. Kredit 7820",
+      "Debet 1010 Kredit 6010",
+      "Debet 1010. Kredit 4010"
+    ]
+  },
+  {
+    "question": "Qimmatbaho qog‘ozlar tekinga olindi.",
+    "right": "Debet 0610. Kredit 8530",
+    "wrongs": [
+      "Debet 0610. Kredit 8510",
+      "Debet 0610. Kredit 8520",
+      "Debet 0620. Kredit 8910"
+    ]
+  },
+  {
+    "question": "Ustav kapitalini ko‘paytirishga  foydaning bir kismi o‘tkazildi.",
+    "right": "Debet 8710. Kredit 8330",
+    "wrongs": [
+      "Debet 8710. Kredit 8420",
+      "Debet 8710. Kredit 8530",
+      "Debet 8710. Kredit 8510"
+    ]
+  },
+  {
+    "question": "Rezerv kapitalini nimalarga sarflash mumkin?",
+    "right": "Dividend to’lashga, balans zararini qoplashga",
+    "wrongs": [
+      "Asosiy vositalar sotib olishga",
+      "Kimmatli kog‘ozlar sotib olishga",
+      "Asosiy vositalarni kayta baxolash saldosini xisobdan chikarish uchun"
+    ]
+  },
+  {
+    "question": "Quyidagi xarajatlarning qaysi biri moliyaviy faoliyat bo‘yicha xarajatlarga kiradi?",
+    "right": "Kurs farqi va foiz korinishidagi xarajatlar",
+    "wrongs": [
+      "Asosiy vositalarni hisobdan chiqarishdan zarar",
+      "Bank xizmati uchun to‘lovlar",
+      "Reklama xarajatlari"
+    ]
+  },
+  {
+    "question": "Hisobot davri yakunida asosiy faoliyatdan olingan daromadlar hisobdan chiqarildi.",
+    "right": "Debet 9010. Kredit 9910",
+    "wrongs": [
+      "Debet 9110. Kredit 9910",
+      "Debet 9210. Kredit 9910",
+      "Debet 9420. Kredit 9910"
+    ]
+  },
+  {
+    "question": "Hisobot davri yakunida moliyaviy faoliyatdan olingan daromadlar Hisobdan chiqarildi",
+    "right": "Debet 9500. Kredit 9910",
+    "wrongs": [
+      "Debet 9420. Kredit 9910",
+      "Debet 9300. Kredit 9910",
+      "Debet 9910. Kredit 9800"
+    ]
+  },
+  {
+    "question": "Respublikamizda tannarxni aniqlashda qaysi usulni qo‘llash taqiqlangan?",
+    "right": "Lifo",
+    "wrongs": [
+      "FIFO.",
+      "AVEKO.",
+      "O‘rtacha"
+    ]
+  },
+  {
+    "question": "Umumishlab chiqarish xarajatlari asosiy ishlab chiqarishga hisobdan chiqarildi",
+    "right": "Debet 2010 kredit 2510",
+    "wrongs": [
+      "Debet 2810 kredit 2310",
+      "Debet 2510 kredit 2010",
+      "Debet 9110 kredit 2310"
+    ]
+  },
+  {
+    "question": "Bankdagi boshqa maxsus hisobvarakdan kassaga naqd pul olindi",
+    "right": "Debet 5010  kredit 5530",
+    "wrongs": [
+      "Debet 5010 kredit 5710",
+      "Debet 5010 kredit 5110",
+      "Debet 5010 kredit 5510"
+    ]
+  },
+  {
+    "question": "Inventarizaiiya natijasida kassadagi pul mablag‘larining kamomadi kassir bo‘yniga qo‘yildi",
+    "right": "Dt 4730 kt 5910",
+    "wrongs": [
+      "Debet 4710 kredit 5010",
+      "Debet 4730 kredit 5010",
+      "Debet 4730 kredit 9210"
+    ]
+  },
+  {
+    "question": "Qabul qilingan valyutaning so‘m kursi tushishi natijasida zarar ko‘rildi",
+    "right": "Debet 9620. Kredit 5210",
+    "wrongs": [
+      "Debet 9610. Kredit 5210",
+      "Debet 9520. Kredit 5210",
+      "Debet 9910. Kredit 5210"
+    ]
+  },
+  {
+    "question": "Olingan xorij valyutasi va milliy valyuta o‘rtasidagi kursning ijobiy farqi aks ettirildi",
+    "right": "Debet 5210. Kredit 9540",
+    "wrongs": [
+      "Debet 5210. Kredit 9520",
+      "Debet 5210. Kredit 5210",
+      "Debet 9520. Kredit 5110"
+    ]
+  },
+  {
+    "question": "Hisobdor shaxs bo‘nakning ortikcha kismini kassaga topshirdi",
+    "right": "Dt 5010 kt 4210",
+    "wrongs": [
+      "Debet 6710. Kredit 5010",
+      "Debet 5020. Kredit 6710",
+      "Debet 5910. Kredit 5010"
+    ]
+  },
+  {
+    "question": "Xisobdor shaxs naqd pulga material sotib oldi",
+    "right": "Dt 1010 kt 4220",
+    "wrongs": [
+      "Debet 6710. Kredit 5010",
+      "Debet 1020. Kredit 4220",
+      "Debet 6010. Kredit 5010"
+    ]
+  },
+  {
+    "question": "Moddiy resurslar qo‘shilgan qiymat solig‘i bilan sotib olindi",
+    "right": "Debet 4410. Kredit 6010",
+    "wrongs": [
+      "Debet 6010. Kredit 4410",
+      "Debet 4410. Kredit 6410",
+      "Debet 4010. Kredit 6410"
+    ]
+  },
+  {
+    "question": "Hisobot yilidagi taqsimlanmagan foyda hisobiga ta’sischilarga dividend hisoblandi",
+    "right": "Dt 8710 kt 6610",
+    "wrongs": [
+      "Debet 8710. Kredit 7610",
+      "Debet 8710. Kredit 8530",
+      "Debet 8710. Kredit 4610"
+    ]
+  },
+  {
+    "question": "Sotib olingan xususiy aksiyalar ta’sischilardan qaytarib sotib olindi",
+    "right": "Dt 8330 kt 8610",
+    "wrongs": [
+      "Debet 5110. Kredit 8620",
+      "Debet 8610. Kredit 4610",
+      "Debet 8610. Kredit 8310"
+    ]
+  },
+  {
+    "question": "Joriy yilning taksimlanmagan foydasi jamg‘arilgan foydaga o‘tkazildi",
+    "right": "Debet 8710. Kredit 8720",
+    "wrongs": [
+      "Debet 9910. Kredit 8720",
+      "Debet 8720. Kredit 8710",
+      "Debet 9910. Kredit 8710"
+    ]
+  },
+  {
+    "question": "Hisobot yilining sof foyda summasi aniqlandi",
+    "right": "Dt 9910 kt 8710",
+    "wrongs": [
+      "Debet 9910. Kredit 8720",
+      "Debet 9910. Kredit 9800",
+      "Debet 9910. Kredit 6410"
+    ]
+  },
+  {
+    "question": "Hisobot davri yakunida moliyaviy faoliyat bo‘yicha xarajatlarlarni Hisobga oluvchi schyotlar yopildi",
+    "right": "Debet 9910. Kredit 9600",
+    "wrongs": [
+      "Debet 9910. Kredit 9500",
+      "Debet 9910. Kredit 9500",
+      "Debet 9910. Kredit 9300"
+    ]
+  },
+  {
+    "question": "Shartnoma majburiyatlari rioya qilmaganlik uchun jarimalar hisoblandi.",
+    "right": "Dt 9420 kt 6990",
+    "wrongs": [
+      "Debet 9430. Kredit 6990",
+      "Debet 9420. Kredit 6990",
+      "Debet 2510. Kredit"
+    ]
+  },
+  {
+    "question": "Umumxo‘jalik faoliyatidan olingan foydani hisoblang: asosiy faoliyatdan olingan foyda 486 729 m.s. davr xarajatlari 68 428 m.s., moliyaviy ijaradan daromad 58 484 m.s., royalti ko‘rinishidagi daromad 9023 m.s., moliyaviy faoliyatdan olingan boshqa daromadlar 4873, moliyaviy faoliyat xarajatlari 39 482.",
+    "right": "451 199",
+    "wrongs": [
+      "627362 m.s",
+      "817391 m.s",
+      "871739 m.s"
+    ]
+  },
+  {
+    "question": "Dastgohga bir oylik eskirish hisoblang: dastlabki qiymati 137 638 000 so‘m tugatish qiymati – 7 193 000 so‘m., xizmat muddati - 5 yil",
+    "right": "2 174 083,333",
+    "wrongs": [
+      "3 851 013.33",
+      "4 826 031.33",
+      "9 528 401.66"
+    ]
+  },
+  {
+    "question": "Binoning boshlang‘ich qiymati – 700 mln so‘m, uning foydalanish muddati yigirma yil, tugatish qiymati – 50 mln so‘m. To‘g‘ri chiziqli usulida 1 oylik amortizatsiya hisoblang.",
+    "right": "2 708 333,33",
+    "wrongs": [
+      "2503 333 so‘m",
+      "1017 333 so‘m",
+      "3107 333 so‘m"
+    ]
+  },
+  {
+    "question": "Xodimning oylik maoshi 3 500 000 so‘m, 24 kunga ta’tilga chiqdi, ta’til hisoblang.",
+    "right": "3 320 158/ 3 307 086 (3500/25,3*24)",
+    "wrongs": [
+      "3 360 000",
+      "3 500 000",
+      "3 335 293"
+    ]
+  },
+  {
+    "question": "Ishchiga har bir detal uchun 50 000 so‘m ish haqi hisoblanadi, shu  oyda 100 ta detal tayyorladi va oylik ish haqi hisobidan farzandini xususiy maktabda o‘qitish uchun 3 500 000 to‘ladi, daromad solig‘i hisobang, imtiyozni inobatga oling.",
+    "right": "180 000",
+    "wrongs": [
+      "480 000 so‘m",
+      "600 000 so‘m",
+      "360 000 so‘m"
+    ]
+  },
+  {
+    "question": "Xodim oylik maoshi 4 mln so‘m, unga oxirgi 12 oy davomida 8 mln so‘m mukofot hisoblangan, 1-fevraldan 18 kunga ta’tilga  chiqdi. Ta’til hisoblang.",
+    "right": "3 320 108/ 3 307 086",
+    "wrongs": [
+      "3 820 158",
+      "2 865 612",
+      "3 438 735"
+    ]
+  },
+  {
+    "question": "Xodim oyligi 6 mln so‘m, Bir oyda ish kunlari 22 kun, 7 kunga kasallik nafaqasiga chiqdi, ish staji 4 yil. Xodimga nafaqa hisoblang.",
+    "right": "1 145 454,55",
+    "wrongs": [
+      "2 800 250,00",
+      "1 050 219,20",
+      "1 908 222,32"
+    ]
+  },
+  {
+    "question": "Oy oxirida valyuta pul mablag‘lari korxonada 01.01.2024 sanada 900 AQSh dollorini tashkil qilgan, kurs bir dollor uchun  12000 so‘m, oy oxirida 12500 so‘mni tashkil qilgan, kurs farqini aniqlang.",
+    "right": "Debet 5210. Kredit 9540 450 000",
+    "wrongs": [
+      "Debet 9620. Kredit 5210 550 000",
+      "Debet 5210. Kredit 9340 333 000",
+      "Debet 5510. Kredit 9540 445 000"
+    ]
+  },
+  {
+    "question": "Asosiy vositalar shartnomaga muvofiq uzoq muddatga ijaraga olindi",
+    "right": "Debet 0310 kredit 7910",
+    "wrongs": [
+      "Debet 0310 kredit 6810",
+      "Debet 6850 kredit 0310",
+      "Debet 0310 kredit 6850"
+    ]
+  },
+  {
+    "question": "Uzoq muddatli ijaraga olingan asosiy vositalar uchun joriy ijara haqi hisoblandi.",
+    "right": "Debet 7910  kredit 6950",
+    "wrongs": [
+      "Debet 6910 kredit 7910",
+      "Debet 6910 kredit 5110",
+      "Debet 7910 kredit 0310"
+    ]
+  },
+  {
+    "question": "Uzoq muddatli ijara majburiyatlari joriy qismga  o‘tkazildi.",
+    "right": "Debet 7910  kredit 6950",
+    "wrongs": [
+      "Debet 7910 kredit 0310",
+      "Debet 6910 kredit 5110",
+      "Debet 9610 kredit 6920"
+    ]
+  },
+  {
+    "question": "Yalpi foydani aniqlang",
+    "right": "YAF=SST-IT",
+    "wrongs": [
+      ".YAF= SST-AFF",
+      "YAF=UFF-IT",
+      "YAF=UF-DX-BD"
+    ]
+  },
+  {
+    "question": "Asosiy faoliyatning foydasini aniqlang.",
+    "right": "AFF = YAF-DX+BD-BZ",
+    "wrongs": [
+      "AFF= SST- IT ",
+      "AFF=UF +FF –FZ",
+      "YAF=AFF-DX+BD"
+    ]
+  },
+  {
+    "question": "Umumxo‘jalik faoliyatning foydasini aniqlang",
+    "right": "UF=AFF+MD-MX",
+    "wrongs": [
+      "UFF= SST- IT",
+      "UFF=AFF +FF –FZ",
+      "UFF=AFF-DX+BD"
+    ]
+  },
+  {
+    "question": "Soliq to‘lagunga qadar foydani aniqlang",
+    "right": "STF=UF+FP-FZ",
+    "wrongs": [
+      "STF= SST- IT",
+      "STF=AFF +FF –FZ",
+      "STF=AFF-DX+BD"
+    ]
+  },
+  {
+    "question": "Sof foydani aniqlang.",
+    "right": "SF= STF-DS-BS",
+    "wrongs": [
+      "SF= SST- IT",
+      "SF=AFF +FF –FZ",
+      "SF=AFF-DX+BD"
+    ]
+  },
+  {
+    "question": "Oy oxirida valyuta pul mablag‘lari korxonada 01.01.2024 sanada 1500 AQSH dollorini tashkil qilgan, kurs bir dollor uchun  12000 so‘m, oy oxirida 12500 so‘mni tashkil qilgan, kurs farqini aniqlang.",
+    "right": "Debet 5210. Kredit 9540 750 000",
+    "wrongs": [
+      "Debet 9620. Kredit 5210 550 000",
+      "Debet 5210. Kredit 9340 333 000",
+      "Debet 5510. Kredit 9540 445 000"
+    ]
+  },
+  {
+    "question": "Asosiy vositaning boshlang‘ich qiymati – 50 mln so‘m, uning eskirishi - 40 mln bo‘lgan asosiy vosita hisobdan chiqarildi, 2 mln so‘mlik metalom kirim qilindi. Moliyaviy natijani hisoblang.",
+    "right": "8 MLN ZARAR",
+    "wrongs": [
+      "14  mln so‘m zarar",
+      "9  mln so‘m zarar",
+      "12  mln so‘m zarar"
+    ]
+  },
+  {
+    "question": "Auditorlik tashkilotlari qaysi muassasa tomonidan ro‘yxatga olinadi?",
+    "right": "O‘zbekiston Respublikasi Moliya vazirligi huzuridagi Auditorlar palatasi",
+    "wrongs": [
+      "Soliq Qo‘mitasi",
+      "Vazirlar Mahkamasi",
+      "Moliya Vazirligi"
+    ]
+  },
+  {
+    "question": "Qaysi buxgalterlik provodkani auditor to’g’ri deb hisoblaydi. Kassadan bankga pul kelib tushdi",
+    "right": "debet 5110 kredit 5010",
+    "wrongs": [
+      "debet 5010 kredit 5110",
+      "debet 6710 kredit 5010",
+      "debet 5110 kredit 2010"
+    ]
+  },
+  {
+    "question": "Auditor uchun inventarizatsiya nima?",
+    "right": "Tegishli hujjatlar bilan mosligini aniqlash va tasdiqlash",
+    "wrongs": [
+      "mahsulotni sotish",
+      "inventar sotib olish",
+      "moddiy boyliklarni sanash"
+    ]
+  },
+  {
+    "question": "Auditor teshiruvi natijasida materiallarning kamomadi aniqlandi",
+    "right": "DT 5910 KT 1000",
+    "wrongs": [
+      "debet 6010 kredit 1510",
+      "debet 6010 kredit 1010",
+      "debet 1010 kredit 6010"
+    ]
+  },
+  {
+    "question": "1 yanvardan 31 dekabrgacha bo‘lgan davr qanday davr hisoblanadi?",
+    "right": "Hisobot davri",
+    "wrongs": [
+      "faoliyat boshlanishi",
+      "audit davri",
+      "joriy davr"
+    ]
+  },
+  {
+    "question": "Nomoddiy aktivlar inventarizatsiyasini o‘tkazishda auditor qaysi standartga asoslanadi?",
+    "right": "19 yoki 7",
+    "wrongs": [
+      "buxgalteriya hisobi milliy standartlari № 1",
+      "buxgalteriya hisobi milliy standartlari № 4",
+      "buxgalteriya hisobi milliy standartlari № 7"
+    ]
+  },
+  {
+    "question": "Auditor mahsulot sotish bilan bog‘liq ma’lumotlarni qaysi hisobvaraqlardan oladi?",
+    "right": "4010, 6310, 9010",
+    "wrongs": [
+      "4310, 9110, 3110",
+      "4010, 9010, 6710",
+      "0950, 0310, 4730"
+    ]
+  },
+  {
+    "question": "Auditor tekshiruv jarayonida bankdagi pul mablag‘lari holati xususidagi ma’lumotlarni qaysi xujjatdan oladi?",
+    "right": "Aylanma qaydnoma",
+    "wrongs": [
+      "kirim orderi",
+      "schyot-faktura",
+      "chiqim orderi"
+    ]
+  },
+  {
+    "question": "Bankdagi dastlabki hujjatlar quydagilardan qaysilari?",
+    "right": "To’lov topshiriqnomasi",
+    "wrongs": [
+      "schyot-faktura",
+      "shartnoma",
+      "naryad"
+    ]
+  },
+  {
+    "question": "Ishlab chiqarish zahiralari balansning qaysi qismida joylashgan?",
+    "right": "Aktiv 2 qism",
+    "wrongs": [
+      "aktiv I bo‘lim",
+      "passiv II bo‘lim",
+      "passiv I bo‘lim"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Prezidentining “Auditorlarni sertifikatlashtirish tizimini takomillashtirish bo‘yicha qo‘shimcha chora-tadbirlar to‘g‘risida” qarori qachon qabul qilingan?",
+    "right": "04.08.2021",
+    "wrongs": [
+      "03.08.2022",
+      "10.05.2021",
+      "7.12.2023"
+    ]
+  },
+  {
+    "question": "Auditor asosiy vositalarni qabul qilish-topshirish to‘g‘risidagi ma’lumotni qaysi shakldan oladi?",
+    "right": "AV-1",
+    "wrongs": [
+      "AV-2 shakl",
+      "AV-3 shakl",
+      "AV-6 shakl"
+    ]
+  },
+  {
+    "question": "Qaysi moddalar balansning “majburiyatlar” qismida joylashgan?",
+    "right": "uzoq muddatli majburiyatlar, joriy muddatli majburiyatlar",
+    "wrongs": [
+      "uzoq muddatli qarzlar, uzoq muddatli aktivlar, debitorlar",
+      "uzoq muddatli majburiyatlar, qisqa muddatli qarzlar",
+      "uzoq muddatli aktivlar,joriy aktivlar"
+    ]
+  },
+  {
+    "question": "Auditor teshiruvi natijasida asosiy vositlarning boshlang‘ich (qayta tiklash) qiymati hisobdan chiqarilganda",
+    "right": "debet 9210,  kredit (0110-0190)",
+    "wrongs": [
+      "debet 9410, kredit (0110-0190)",
+      "debet 9430, kredit (0110-0190)",
+      "debet 9010, kredit (0110-0190)"
+    ]
+  },
+  {
+    "question": "“Auditorlik faoliyati to‘g‘risidagi” Qonuni qachon qabul qilingan",
+    "right": "25.02.2021",
+    "wrongs": [
+      "1999y 5 fevral",
+      "1991y 30 noyabr",
+      "2001y 21 oktyabr"
+    ]
+  },
+  {
+    "question": "Majburiy auditorlik tekshiruvi natijalari qanday xujjat bilan rasmiylashtiriladi?",
+    "right": "Auditorlik xulolasi yoki hisoboti",
+    "wrongs": [
+      "ma’lumotnoma",
+      "bayonnoma",
+      "dalolatnoma"
+    ]
+  },
+  {
+    "question": "Byudjet bilan hisob-kitoblar balansning qaysi qismi va bo‘limida ko‘rsatilgan?",
+    "right": "Passiv III bo‘lim",
+    "wrongs": [
+      "II aktiv bo‘lim",
+      "aktiv I bo‘lim",
+      "passiv I bo‘lim"
+    ]
+  },
+  {
+    "question": "Zahira kapitali balansning qaysi qismida joylashgan?",
+    "right": "passiv IV bo‘lim",
+    "wrongs": [
+      "passiv II bo‘lim",
+      "aktiv I bo‘lim",
+      "aktiv II bo‘lim"
+    ]
+  },
+  {
+    "question": "Auditor va mijoz o‘rtasidagi kelishmovchiliklarni qaysi idora ko‘rib chiqadi?",
+    "right": "Sud organlari, auditorlik palatasi",
+    "wrongs": [
+      "Adliya Vazirligi",
+      "Vazirlar Maxkamasi",
+      "Moliya Vazirligi"
+    ]
+  },
+  {
+    "question": "Auditorlik tashkilotlari ochiq turdagi aktsiyadorlar jamiyati shaklida faoliyat ko‘rsatishi mumkinmi?",
+    "right": "Mumkin emas",
+    "wrongs": [
+      "mumkin",
+      "mumkin, lekin ma’suliyati cheklangan holda",
+      "moliya vazirligi ruxsati bilan mumkin"
+    ]
+  },
+  {
+    "question": "Ichki audit to‘g‘risidagi Nizom qachon qabul qilingan?",
+    "right": "Vazirlar Maxkamasining 2022 yil 01 avgust 416 son qarori",
+    "wrongs": [
+      "O‘zR Prezidentining 2017 yil 4 aprel 615 son qarori",
+      "Vazirlar Maxkamasining 2023 yil 22 sentyabr 365 son qarori",
+      "Vazirlar Maxkamasining 2016 yil 20 oktyabr 416 son qarori"
+    ]
+  },
+  {
+    "question": "Renking bu-?",
+    "right": "Auditorlik tashkilotlarining faoliyatini tavsiflovchi muayyan ko’rsatgichlar bo’yicha guruhlarga ajratilgan auditorlik tashkilotlarining tartibga solingan ro‘yxatlarini shakllantirish",
+    "wrongs": [
+      "Auditorlik tashkilotlarining auditorlik xizmatlarini ko‘rsatish bo‘yicha tadbirkorlik faoliyati.",
+      "Auditorlik tashkilotlarining auditorlik faoliyati sohasidagi vakolatli davlat organi rasmiy veb-saytiga joylashtirilgan ro‘yxati.",
+      "Auditorlik faoliyatidagi asosiy prinsiplar "
+    ]
+  },
+  {
+    "question": "Auditorlik faoliyatini amalga oshirish uchun litsenziya berish, to‘xtatish, bekor qilish, tiklash to‘g‘risidagi qaror qaysi idora buyrug‘i bilan rasmiylashtiriladi?",
+    "right": "Moliya vazirligi",
+    "wrongs": [
+      "Adliya Vazirligi",
+      "Vazirlar Maxkamasi",
+      "Soliq Qo‘mitasi"
+    ]
+  },
+  {
+    "question": "Auditorlik faoliyatini litsenziyalash tartibi to‘g‘risidagi Nizom qachon qabul qilingan?",
+    "right": "Vazirlar Maxkamasining 2019 yil 13 mart 218 son qarori",
+    "wrongs": [
+      "O‘zR Prezidentining 2017 yil 4 aprel 615 son qarori",
+      "Vazirlar Maxkamasining 2018 yil 16 oktyabr 215 son qarori",
+      "Vazirlar Maxkamasining 2016 yil 20 oktyabr 215 son qarori"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi auditorlik faoliyati sohasidagi vakolatli davlat organi-?",
+    "right": "Moliya vazirligi",
+    "wrongs": [
+      "Respublika auditorlik jamoat birlashmalari",
+      "Vazirlar Mahkamasi",
+      "Auditorlar palatasi"
+    ]
+  },
+  {
+    "question": "Auditorlik tashkilotlari to‘g‘risidagi Nizom qachon qabul qilingan?",
+    "right": "Vazirlar Maxkamasining 2007 yil 4 aprel 615 son qarori",
+    "wrongs": [
+      "Vazirlar Maxkamasining 2006 yil 16 oktyabr 215 son qarori",
+      "Vazirlar Maxkamasining 2000 yil 22 sentyabr 365 son qarori",
+      "Vazirlar Maxkamasining 2006 yil 20 oktyabr 215 son qarori"
+    ]
+  },
+  {
+    "question": "Malaka sertifikatiga ega bo‘lgan auditor xar yili necha soatdan kam bo‘lmagan malaka oshirish kurslarini o‘tishlari shart?",
+    "right": "60 soat",
+    "wrongs": [
+      "30 soat",
+      "50    oat",
+      "100 soat"
+    ]
+  },
+  {
+    "question": "Auditor malaka sertifikati qaysi idora tomonidan beriladi?",
+    "right": "Moliya vazirligi",
+    "wrongs": [
+      "Adliya Vazirligi",
+      "Vazirlar Maxkamasi",
+      "Soliq Qo‘mitasi"
+    ]
+  },
+  {
+    "question": "Auditorlik tashkilotlari bitta xo‘jalik yurituvchi subyektning auditorlik tekshiruvini necha yildan ortiq ketma-ket o‘tkazish xuquqiga ega emas?",
+    "right": "7 yil",
+    "wrongs": [
+      "5 yil",
+      "6 yil",
+      "3 yil"
+    ]
+  },
+  {
+    "question": "Auditorlik tashkilotning rahbari necha yilda Moliya Vazirligi tomonidan attestatsiyadan o‘tkaziladi?",
+    "right": "5 yilda bir marta",
+    "wrongs": [
+      "2 yil",
+      "3 yil",
+      "4        yil"
+    ]
+  },
+  {
+    "question": "Auditor korxona asosiy vositalarga amortizatsiya hisoblanganda qaysi usulda hisoblanishini qayerda ko‘rishi mumkin?",
+    "right": "Hisob siyosati yoki BHMS 5",
+    "wrongs": [
+      "soliq kodeksida",
+      "mehnat kodeksida",
+      "fuqorolik kodeksida"
+    ]
+  },
+  {
+    "question": "Asosiy  vositlarning amortizatsiyasi hisobdan chiqarilganda qaysi provodka bilan aks ettiriladi ?",
+    "right": "debet (0210-0290) kredit 9210,",
+    "wrongs": [
+      "debet 9410, kredit (0210-0290)",
+      "debet 9430, kredit (0210-0290)",
+      "debet 9010, kredit (0210-0290)"
+    ]
+  },
+  {
+    "question": "Mol yetkazib beruvchilardan tovar moddiy zaxiralarini olish uchun ishonchnoma qaysi muddatga beriladi?",
+    "right": "10 kun",
+    "wrongs": [
+      "bir xaftaga",
+      "bir oyga",
+      "20    unga"
+    ]
+  },
+  {
+    "question": "Asosiy vositalarning chiqib ketish sabablari?",
+    "right": "Hisobdan chiqarish, realizatsiya, tekinga berish",
+    "wrongs": [
+      "xususiy mablag‘lar va uzoq muddatli qarzlar",
+      "tekinga va grantga olish",
+      "hisobdan chiqarish"
+    ]
+  },
+  {
+    "question": "Auditor tovar moddiy zaxiralari mavjudligini tekshirish uchun",
+    "right": "Material hisoboti",
+    "wrongs": [
+      "ombor daftari ma’lumotlarini ko‘rishi kerak",
+      "omborchini so‘roq qilishi kerak",
+      "kreditor qarzlarni ko‘rishi kerak"
+    ]
+  },
+  {
+    "question": "Yangi buhgalteriya hisobi to’g’risidagi qonuni O‘zbekistonda qachondan joriy etildi?",
+    "right": "2016 yil 31 mart",
+    "wrongs": [
+      "1997 yil 24 aprel",
+      "1996 yil 30 avgust",
+      "1999 yil 1 yanvar"
+    ]
+  },
+  {
+    "question": "Auditorlik tashkilotlari qaysi muassasa tomonidan ro‘yhatga olinadi?",
+    "right": "Moliya Vazirligi  HUZURIDAGI AUDITORLAR PALATASI",
+    "wrongs": [
+      "Soliq Qo‘mitasi",
+      "Vazirlar Maxkamasi",
+      "Moliya Vazirligi"
+    ]
+  },
+  {
+    "question": "Quyida keltirilgan auditorlik dalillaridan qaysi biri ishonchliroq?",
+    "right": "Yozma dalillar",
+    "wrongs": [
+      "1.    Og‘zaki dalillar",
+      "Rasmiy dalillar",
+      "2.    Yozma dalillar"
+    ]
+  },
+  {
+    "question": "Qaysi asosiy vositalarga eskirish hisoblanmaydi.",
+    "right": "Yer, uzoq muddatli ekinlar, hayvonlar, kitoblar",
+    "wrongs": [
+      "1.    Mebel va ofis jixozlariga",
+      "Ishlab chiqarishdagi uskunalarga",
+      "2.    Yuk mashinalariga."
+    ]
+  },
+  {
+    "question": "Auditorlik faoliyatini amalga oshirish to‘g‘risidagi qonun qaysi sonli qarori bilanqabul qilingan?",
+    "right": "O’RQ 677,",
+    "wrongs": [
+      " O‘RQ-576-son",
+      "1.     O‘RQ-4611-son",
+      "2.     O‘RQ-1599-son."
+    ]
+  },
+  {
+    "question": "Auditor qanday hollarda jiddiylikni ko‘rib chiqishi lozim?",
+    "right": "1.    Moliyaviy hisobotlardagi muhim xatolik ehtimoli mavjud bo‘lsa",
+    "wrongs": [
+      "Auditorlik vaqti va chuqurligini aniqlashda",
+      "Auditorlik amallarining xususiyatlarini aniqlashda",
+      "Talabga javob berilmaganda"
+    ]
+  },
+  {
+    "question": "Qaysi davlat auditning Vatani hisoblanadi?",
+    "right": "Buyuk Britaniya",
+    "wrongs": [
+      "AQSh;",
+      "Italiya;",
+      "Polsha."
+    ]
+  },
+  {
+    "question": "Auditorlik xizmatlarining asosiy vazifasi nimalardan iborat?",
+    "right": "Tekshirilayotgan korxonaning moliyaviy ahvoli togrisida xolis xulosa berish",
+    "wrongs": [
+      "Axborotdan foydalanuvchilarga ma’lumotlarni bevosita baholash va sifatini aniqlashga yordam beradi",
+      "Iqtisodiy axborotlarni haqqoniyligini tasdiqlash",
+      "Inqirozga tushmaslik uchun qarorlarning qabul qilinishini nazorat qilish"
+    ]
+  },
+  {
+    "question": "Majburiy auditorlik tekshiruvi natijalari qanday xujjat bilan rasmiylashtiriladi?",
+    "right": "Auditorlik xulosasi",
+    "wrongs": [
+      "Xulosa",
+      "Bayonnoma",
+      "Dalolatnoma"
+    ]
+  },
+  {
+    "question": "Mutaxassis (ekspert) lar xizmatidan foydalanilgandan keyin auditor zimmasidan javobgarlik olinadimi?",
+    "right": "Soqit qilmaydi",
+    "wrongs": [
+      "Tuliq olinadi",
+      "Qisman olinadi",
+      "Xukumat qaroriga asosan olinadi"
+    ]
+  },
+  {
+    "question": "Buxgalteriya balansining passiv qismi qaysi moddalardan iborat:",
+    "right": "O‘z mablag‘larining manbalari, uzoq muddatli va qisqa muddatli majburiyatlar",
+    "wrongs": [
+      "O‘z mablag‘larining manbalari, uzoq muddatli kreditlar",
+      "O‘z mablag‘larning manbalari majburiyatlar, debitorlik qarzlari",
+      "O‘z mablag‘larining manbalari, asosiy vosita, pul mablag‘lari"
+    ]
+  },
+  {
+    "question": "Kassa operatsiyalarining tekshiruvi nimadan boshlanadi?",
+    "right": "Kassa hujjatlarini umumiy tahlil qilishdan",
+    "wrongs": [
+      "Pul hujjatlariga asosan qoldiq chiqarishdan",
+      "Pul mablag‘lari saqlanishi ta’minlanishining tekshiruvidan",
+      "Kirim va chiqim kassa xujjatlarining tekshiruvidan"
+    ]
+  },
+  {
+    "question": "Materiallarni sotib olish vaqtiga qarab qaysi bahoda hisoblash maqsadga muvofiq  va bu usul foyda summasini to‘g’riroq hisoblashga olib keladi.",
+    "right": "FIFO",
+    "wrongs": [
+      "AVECO",
+      "O‘rtacha aniqlangan tannarx.",
+      "Ulgurji baho."
+    ]
+  },
+  {
+    "question": "Inventarizatsiya nima?",
+    "right": "Balansdagi mol mulkni qayta hisoblash",
+    "wrongs": [
+      "Mahsulotni sotish",
+      "Inventar sotib olish. ",
+      "Moddiy boyliklarni sanash."
+    ]
+  },
+  {
+    "question": "Mahsulot tan narxi bu - ...",
+    "right": "ishlab chiqarish uchun sarflangan barcha xarajatlarning puldagi ifodasi, yaʼni mahsulotning ishlab chiqarish xarajati.",
+    "wrongs": [
+      "1.      Jami ishlab chiqarish xarajatlari.",
+      "2.      Tashish xarajatlari.",
+      "Xarajat moddalari"
+    ]
+  },
+  {
+    "question": "Moliyaviy hisobotni topshirish muddati kim tomondan belgilanadi?.",
+    "right": "Moliya vazirligi",
+    "wrongs": [
+      "Umumiy majlis.",
+      "Auditorlik tashkiloti",
+      "Soliq qo’mitasi"
+    ]
+  },
+  {
+    "question": "Asosiy vositalarning eskirish me’yorlari qaysi hujjat bilan tasdiqlangan?",
+    "right": "BHMS 5",
+    "wrongs": [
+      "Xarajatlar tarkibi to‘g‘risidagi Nizom.",
+      "Moliya Vazirligining yo‘riqnomalari.",
+      "Vazirlar Mahkamasining Qarorlari."
+    ]
+  },
+  {
+    "question": "Karxona auditorlik firmaga xizmati uchun xaq to‘ladi?",
+    "right": "debet 6010 kredit 5110",
+    "wrongs": [
+      "debet 55110 kredit 4010",
+      " debet 6010kredit 5010",
+      "debet 9430 kredit 6310"
+    ]
+  },
+  {
+    "question": "Karxona bank xizmati uchun xaq to‘ladi?",
+    "right": "debet 6010 kredit 5110",
+    "wrongs": [
+      "debet 55110 kredit 4010",
+      " debet 6010kredit 5010",
+      "debet 9430 kredit 6310"
+    ]
+  },
+  {
+    "question": "Kassadigi meyordan o‘rtiqcha pul hisob varag‘iga qaytirildi?",
+    "right": "debet 5110 kredit 5010",
+    "wrongs": [
+      "debet 5010 kredit 5110",
+      " debet 5110 kredit 6010",
+      "debet 4010 kredit 5110"
+    ]
+  },
+  {
+    "question": "Xarajatlar elementiga quyidagilardan qaysi biri kiradi?",
+    "right": "hammasi",
+    "wrongs": [
+      "materiallar, yoqilg‘i, elektr energiya",
+      "amortizatsiya ajratmalari",
+      "IHF, ijtimoiy sug‘urta ajratmalari"
+    ]
+  },
+  {
+    "question": "Xarajatlar tarkibi to‘g‘risidagi Nizomga muvofiq davr xarajatlari?",
+    "right": "Сотиш харажатлари”; 9420 “Маъмурий харажатлар”; 9430 “Бошқа операцион харажатлар",
+    "wrongs": [
+      "sotish xarajatlari,ma’muriy xarajatlar, transport xarajatlari",
+      "sotish xarajatlari, boshqaruv xarajatlari, boshqa xarajatlar",
+      "sotish xarajatlari, boshqaruv xarajatlari"
+    ]
+  },
+  {
+    "question": "Yillik moliyaviy hisobotga qaysi shakllar kiradi?",
+    "right": "Buxgalteriya balansi, moliyaviy natijalar, xususiy kapital togrisida, pul oqimlari togrisida",
+    "wrongs": [
+      "buxgalteriya balansi, moliyaviy natijalar, asosiy vositalar, mahsulotlar sotish to‘g‘risidagi hisobotlar",
+      "buxgalteriya balansi, moliyaviy natijalar,, pul oqimlari va ishlab chiqarish qarorlari to‘g‘risidagi hisobotlar",
+      "buxgalteriya balansi, moliyaviy natijalar, debitorlik va kreditorlik qarzlar to‘g‘risidagi ma’lumotnoma"
+    ]
+  },
+  {
+    "question": "2021 yilda ijtimoiy soliq stavkasi",
+    "right": "12%, 25%",
+    "wrongs": [
+      "15%, 25%",
+      "12%, 18%",
+      "12%, 24%"
+    ]
+  },
+  {
+    "question": "Qaysi javobda maqsadli jamgarmalarga to‘lovlar ko’rsatilgan?",
+    "right": "ijtimoiy soliq",
+    "wrongs": [
+      "qo‘shilgan qiymat solig‘i",
+      "davlat bojlari",
+      "yer solig‘i"
+    ]
+  },
+  {
+    "question": "Quyida qayd etilgan soliqlarning qaysi biri mahalliy byudjetga tushadi",
+    "right": "er solig‘i",
+    "wrongs": [
+      "yer osti boyliklaridan foydalanganlik uchun soliq",
+      "yuridik shaxslardan olinadigan foyda soliq",
+      "qo‘shilgan qiymat solig‘i"
+    ]
+  },
+  {
+    "question": "Quyida qayd etilgan soliqlarning qaysi biri umumdavlat solig‘i hisoblanadi",
+    "right": "qo‘shilgan qiymat solig‘",
+    "wrongs": [
+      "mol-mulk solig‘i",
+      "obodonlashtirish ishlari va infratuzilmani rivojlantirish uchun soliq",
+      "foyda solig‘i"
+    ]
+  },
+  {
+    "question": "Soliq majburiyati",
+    "right": "Soliq to’lovchining soliq qonunchiligiga muvofiq davlat oldida muayyan miqdorda soliqlar va yig'’mlarni belgilangan muddatda to’lash majburiydir",
+    "wrongs": [
+      "Davlat soliq xizmati organlarining soliq to‘g‘risidagi qonun hujjatlariga muvofiq yuzaga keladigan majburiyati",
+      "Yuridik shaxslarning soliq to‘g‘risidagi qonun hujjatlariga muvofiq yuzaga keladigan majburiyati",
+      "Jismoniy shaxslarning soliq to‘lovlari bo‘yicha majburiyati"
+    ]
+  },
+  {
+    "question": "Davlat obligatsiyalari va davlatning boshqa qimmatli kogozlari bo‘yicha dividendlar va foizlar soliqqa tortiladimi?",
+    "right": "ozod etiladi",
+    "wrongs": [
+      "soliqqa tortiladi",
+      "imtiyozli stavkalarda tortiladi.",
+      "qisman soliqqa tortiladi"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslar daromadlarini soliqqa tortishda qaysi daromadlar soliqqa tortilmaydi?",
+    "right": "davlat pensiyalari,  stipendiya, moddiy yordam",
+    "wrongs": [
+      "ish haqi, aliment.",
+      "moddiy yordam, stipendiya",
+      "pensiya, mukofot"
+    ]
+  },
+  {
+    "question": "Qaysi javobda mol-mulk solig‘ining soliqqa tortish ob’yekti berilgan",
+    "right": "Soliqqa tortiladigan mulk",
+    "wrongs": [
+      "pul mablag‘lari",
+      "kapital qo‘yilmalar",
+      "nomoddiy aktivlar."
+    ]
+  },
+  {
+    "question": "QQS to‘lovchining soliq solinadigan bazasiga qanday hollarda tuzatish kiritiladi?",
+    "right": "Majburiyat umid qilib bo’lmaydigan qarzdorlik deb hisobdan chiqarilganda",
+    "wrongs": [
+      "narxlar o‘zgarganda, sotib oluvchi siylovdan (skidkadan) foydalanganda.",
+      "bajarilgan ishlardan, ko‘rsatilgan xizmatlardan voz kechilganda",
+      "tovarlar to‘liq yoki qisman qaytarilganda"
+    ]
+  },
+  {
+    "question": "Korxona uchun soliqqa tortish tizimi va xususiyatlari qaysi meyoriy hujjatda keltirilgan?",
+    "right": "O‘zbekiston Respublikasining Soliq kodeksi",
+    "wrongs": [
+      "«Buxgaltyeriya hisobi to‘g‘risida» qonunda",
+      "korxona ustavida",
+      "soliq kodeksida."
+    ]
+  },
+  {
+    "question": "Soliq siyosatini amalga oshirishda davlat qanday maqsadlarni ko‘zlaydi",
+    "right": "fiskal, iqtisodiy, ijtimoiy, monetar, nazorat, ekologik maqsad",
+    "wrongs": [
+      "fiskal, iqtisodiy, demografik, ekologik hamda xalqaro maqsad",
+      "fiskal, iqtisodiy, ijtimoiy, monetar, nazorat, ekologik maqsad",
+      "fiskal, iqtisodiy, ijtimoiy, ekologik, monetar, xalqaro maqsad"
+    ]
+  },
+  {
+    "question": "Soliqlarni undirish qaysi organlar vakolatiga kiradi",
+    "right": "soliq xizmati organlari, bojxona xizmati organlari, sud organlari",
+    "wrongs": [
+      "soliq xizmati organlari, bojxona xizmati organlari",
+      "sud va prokuratura organlari",
+      "sud va prokuratura organlari"
+    ]
+  },
+  {
+    "question": "Qaysi satrda soliq elementlari keltirilgan",
+    "right": "Soliq obyekti, soliq bazasi, soliq stavkasi, soliq davri, hisoblab chiqarish tartibi, hisobotni taqdim etish tartibi, to’lash tartibi",
+    "wrongs": [
+      "soliq turlari, soliq imtiyozi, soliq qarzi, STIR, INPS, soliq yuki",
+      "soliq agenti, soliq chegirmasi, soliq stavkasi",
+      "soliq sub’ekti, soliq chegirmasi, soliq stavkasi"
+    ]
+  },
+  {
+    "question": "Soliq stavkasi nimani ifodalaydi",
+    "right": "Soliq bazasining o’lchov birligiga nisbatan hisoblanadigan soliqning foizlardagi yoki Mutlaq summadagi miqdori",
+    "wrongs": [
+      "soliq bazasi (obyekti)ning bir qismini  byudjetga olishn",
+      "soliq imtiyozlari bo‘yicha chegirmalarni",
+      "bir xil tartibda soliq undirishni"
+    ]
+  },
+  {
+    "question": "Soliq va yig‘imlar byudjetga quyidagi ketma-ketlikda hisobga olinadi",
+    "right": "Asosiy soliq summasi,PENYA (jarima foizi),SOLIQ JARIMALARI",
+    "wrongs": [
+      "jarima summalari, asosiy summa, hisoblangan penya",
+      "hisoblangan penya, jarima summalari, asosiy summa",
+      "asosiy summa, jarima summalari, hisoblangan penya"
+    ]
+  },
+  {
+    "question": "Soliq stavkalarini kim tasdiqlaydi",
+    "right": "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "wrongs": [
+      "O‘zbekiston Respublikasi Davlat soliq qo‘mitasi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi.",
+      "O‘zbekiston Respublikasi Davlat soliq qo‘mitasi va Moliya vazirligi"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi norezidentlari bo‘lgan yuridik shaxslar qanday manbalaridan soliq to‘laydila",
+    "right": "O‘zbekiston Respublikasidagi faoliyati manbalaridan",
+    "wrongs": [
+      "O‘zbekiston Respublikasidan tashqaridagi faoliyatlari manbalaridan",
+      "O‘zbekiston Respublikasidagi va undan tashqaridagi faoliyatlari manbalaridan",
+      "soliq to‘lovchining hohishiga ko‘ra to‘lanadi"
+    ]
+  },
+  {
+    "question": "Yuridik shaxslar soliqlarni qanday shaklda to‘laydilar",
+    "right": "Naqd pulsiz shaklda",
+    "wrongs": [
+      "naqd pul ko’chirish shaklida",
+      "ayrim hollarda har ikkalasidan ham foydalanish mumkin",
+      "natura shaklida"
+    ]
+  },
+  {
+    "question": "Davlatlarda byudjet daromadining asosiy manbai nima hisoblanadi",
+    "right": "Soliq va tushumlar",
+    "wrongs": [
+      "davlat mulkini sotishdan tushumlar",
+      "soliqsiz to‘lovlar",
+      "Davlat qimmatli qog‘ozlarini joylashtirishdan daromadlar"
+    ]
+  },
+  {
+    "question": "Soliq munosabati sub’ektlari",
+    "right": "Soliq to’lovchilar, soliq agentlari, vakolatli organlar",
+    "wrongs": [
+      "moliya vazirligi, soliq qo‘mitasi",
+      "yuridik va jismoniy shaxslar",
+      "davlat va soliq organlari"
+    ]
+  },
+  {
+    "question": "Soliqlarni undirish qaysi organ vakolatiga kiradi",
+    "right": "soliq xizmati, bojxona xizmati, sud",
+    "wrongs": [
+      "Moliya vazirligi, soliq xizmati, bojxona xizmati",
+      "Sud va prokuratura organlari",
+      "Adliya organlari"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslar tomonidan to’lanadigan mahalliy soliqlar tarkibi qaysi javobda to’g’ri ko’rsatilgan?",
+    "right": "Yer va mol mulk",
+    "wrongs": [
+      "jismoniy shaxslardan olinadigan daromad solig’i, mol-mulk solig’i",
+      "jismoniy shaxslardan olinadigan yer solig’i, jismoniy shaxslardan olinadigan daromad solig’i",
+      "Jismoniy shaxslar tomonidan to’lanadigan mahalliy soliqlar tarkibi qaysi javobda to’g’ri ko’rsatilgan?"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslar mol-mulk solig‘ini qaysi muddatlarda to‘laydilar.",
+    "right": "15 APREL-15 OKTABR",
+    "wrongs": [
+      "15 iyun va 15 dekabrga qadar",
+      "15 yanvarga qadar",
+      "15 noyabrga qadar"
+    ]
+  },
+  {
+    "question": "Soliq imtiyozlarini qanday guruhlash mumkin",
+    "right": "barcha javoblar to‘g‘ri",
+    "wrongs": [
+      "doimiy yoki vaqtinchalik",
+      "iqtisodiy xaraktyerdagi imtiyozlar yoki ijtimoiy xaraktyerdagi imtiyozlar",
+      "barcha javoblar to‘g‘ri"
+    ]
+  },
+  {
+    "question": "Mohiyati  bo‘yicha soliq imtiyozi guruhini ko‘rsating",
+    "right": "butunlay, vaqtinchalik, qisman",
+    "wrongs": [
+      "umumiy va alohida",
+      "butunlay, vaqtinchalik, qisman",
+      "qisqa muddatga, uzoq muddatli, butunlay"
+    ]
+  },
+  {
+    "question": "“Dunyoda faqat o‘lim va soliqlardan qutulib bo‘lmaydi” jumlasi kimga mansub”",
+    "right": "Benjamin Franklin",
+    "wrongs": [
+      "R.Reygan",
+      "J.Keyns",
+      "S.Sismondi"
+    ]
+  },
+  {
+    "question": "“Fuqarolar qonun bilan belgilangan soliqlar va maqalliy yiqimlarni to‘lashga majburdirlar” bu misralar qayerda qayd etilgan",
+    "right": "Konstitutsiya",
+    "wrongs": [
+      "Soliq kodeksi",
+      "Davlat soliq xizmati to‘g‘risida qonun",
+      "Mehnat kodeksi"
+    ]
+  },
+  {
+    "question": "“Soliq” tushunchasiga ta’rif bering",
+    "right": "Soliq deganda davlat byudjetiga undiriluvshi majburiy to‘lov tushuniladi",
+    "wrongs": [
+      "Yuridik shaxslar tomonidan byudjetga undiriladigan to‘lovlar tushuniladi",
+      "Jismoniy shaxslar tomonidan byudjetga to‘lanadigan majburiy to‘lovlar tushuniladi",
+      "Soliq deganda davlat byudjetiga undiriluvshi majburiy to‘lov tushuniladi"
+    ]
+  },
+  {
+    "question": "Bir xil mohiyatga ega bo‘lgan va markazlashgan pul fondini tashkil etadigan soliq, yig‘im, boj va boshqa majburiy to‘lovlarning yig‘indisi – bu ... deyiladi",
+    "right": "Soliq tizimi",
+    "wrongs": [
+      "Soliq siyosati",
+      "Soliq strategiyasi",
+      "Soliq taktikasi"
+    ]
+  },
+  {
+    "question": "Davlat soliq qo‘mitasi tomonidan soliq to‘lovchilarning identifikatsiya raqamlarini (STIR) berish va qo‘llash tizimi qachon joriy etildi?",
+    "right": "1997 yil 1 aprel",
+    "wrongs": [
+      "1994 yil 1yanvar",
+      "1992 yil 1 mart",
+      "1998 yil 1yanvar"
+    ]
+  },
+  {
+    "question": "Davlat soliq xizmati organlari mansabdor shaxslarining maxsus unvonlari qaysi me’yoriy hujjatda keltirilgan",
+    "right": "O‘zbekiston Respublikasining “Soliq xizmati to‘g‘risida”gi Qonunida",
+    "wrongs": [
+      "O‘zbekiston Respublikasining Soliq kodeksida",
+      "O‘zbekiston Respublikasining “Soliq maslahati to‘g‘risida”gi Qonunida",
+      "O‘zbekiston Respublikasining Konstitutsiyasi"
+    ]
+  },
+  {
+    "question": "Davlatning muayyan davrda aniq maqsadlarga qaratilgan soliq sohasidagi faoliyati - ... deyiladi",
+    "right": "Soliq siyosati",
+    "wrongs": [
+      "Soliq tizimi",
+      "Soliq strategiyasi",
+      "Soliq taktikasi"
+    ]
+  },
+  {
+    "question": "Davo qilishning umumiy muddati qancha",
+    "right": "3 yil",
+    "wrongs": [
+      "4 yil",
+      "2 yi",
+      "1 yil"
+    ]
+  },
+  {
+    "question": "Iqtisodiyotni soliqlar vositasida tartibga solishda sud hokimiyatining roli nimadan iborat?",
+    "right": "Soliqlarni undiradi",
+    "wrongs": [
+      "Soliqlarni undiradi",
+      "Soliq imtiyozlarini belgilaydi",
+      "Soliqlarni joriy etadi"
+    ]
+  },
+  {
+    "question": "Korxonalar foydasidan olinadigan soliqlar qaysi qatorda to‘g‘ri keltirilgan",
+    "right": "Foyda solig’i",
+    "wrongs": [
+      "Mol-mulk solig‘i, yer solig‘i, suv resurslaridan foydalanganlik uchun soliq, yer osti boyliklaridan foydalanganlik uchun soliq va boshqalar",
+      "Pensiya fondiga ajratmalar, kasaba uyushmalari fedyeratsiyasiga ajratmalar, bandlik fondiga ajratmalar va boshqalar",
+      "QQS, aksiz solig‘i, jismoniy shaxslardan transport vositalariga benzin, dizel yoqilg‘isi va suyultirilgan gaz ishlatganlik uchun olinadigan soliq"
+    ]
+  },
+  {
+    "question": "Naqd pul tushumlari kelib tushishining xronometraji natijasi soliq to‘lovchini javobgarlikka tortish uchun asos bo‘la oladimi",
+    "right": "Asos bo’la olmaydi",
+    "wrongs": [
+      "Soliq to’lovchilarga  bog‘liq",
+      "Soliq idorasi munosabatiga bog‘liq",
+      "Sud qaroriga bog‘liq"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Prezidentining “Respublika soliq organlari tizimini yanada modyernizatsiya qilish chora-tadbirlari to‘g‘risida”gi PQ-1257-sonli qarori qachon qabul qilingan?",
+    "right": "2010-yil 8‑yanvarda",
+    "wrongs": [
+      "2001 yil 15 iyul",
+      "2007 yil 25 dekabr.",
+      "1997 yil 24 aprel"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi soliq qonunchiligida keltirilgan soliq prinsiplari",
+    "right": "Qonuniylik, aniqlik, oshkoralik, tenglik, xolislik, rag’batlantirish, majburiylik, soliq sirlarini saqlash, soliq yukining asosliligi, bir martalik soliq solish",
+    "wrongs": [
+      "Majburiylik, qonun oldida tenglik, pul mablag‘larining yerkin harakatini cheklamasligi, hamma daromadlarni soliqqa tortish, ijtimoiy adolat tamoyili.",
+      "Oddiylik va xolislik, majburiylik, qonun oldida tenglik, pul mablag‘larining yerkin harakatini cheklamasligi, hamma daromadlarni soliqqa tortish, ijtimoiy adolat tamoyili",
+      "Tadbirkorlik va investitsiyalarni rag‘batlantirish, hamma daromadlarni soliqqa tortish."
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasining “Davlat Soliq xizmati to‘g‘risida”gi Qonuni necha moddadan iborat",
+    "right": "17 moddan iborat.",
+    "wrongs": [
+      "14 moddadan",
+      "12 moddadan",
+      "21 moddadan"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasining amaldagi Soliq kodeksi qachon qabul qilingan",
+    "right": "2007 yil 25  dekabr",
+    "wrongs": [
+      "2001 yil 1 yanvar",
+      "2005 yil 20 iyun",
+      "2007 yil 25  dekabr"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Soliq kodeksi quyidagilarning qaysi birining huquqlarini, majburiyatlarini, vazifalarini belgilaydi",
+    "right": "Soliq to‘lovchilar,Davlat soliq xizmati organlari,Soliq agentlari",
+    "wrongs": [
+      "Chet ellik yuridik va jismoniy shaxslarning",
+      "Soliq organlarining",
+      "Faqat yuridik shaxslaring"
+    ]
+  },
+  {
+    "question": "Qaysi qatorda soliq elementlari to‘liq aks ettirilgan",
+    "right": "Soliq obyekti, soliq bazasi, soliq stavkasi, soliq davri, hisoblab chiqarish tartibi, hisobotni taqdim",
+    "wrongs": [
+      "Soliq solinadigan baza, stavka, hisoblab chiqarish tartibi, soliq davri, soliq hisobotini taqdim etish tartibi, to‘lash tartibi",
+      "Soliq stavka, hisoblab chiqarish tartibi, soliq davri, soliq hisobotini taqdim etish tartibi.",
+      "Soliq  stavkasi, soliq davri, soliq hisobotini taqdim etish tartibi"
+    ]
+  },
+  {
+    "question": "Qaysi soliq turlari stavkalari soliq to‘lovchilarning eksport salohiyatiga ko‘ra tabaqalashtirilgan",
+    "right": "Foyda solig‘I,yer solig‘i",
+    "wrongs": [
+      "yer solig‘i va mol-mulk solig‘i",
+      "Daromad solig‘i va yer solig‘",
+      "Suv resurslaridan foydalanganlik uchun soliq"
+    ]
+  },
+  {
+    "question": "Qaysi vakolatli organ soliq turlarini joriy etish huquqiga ega",
+    "right": "O‘zbekiston Respublikasi Oliy Majlisi (parlament)",
+    "wrongs": [
+      "O‘zbekiston Respublikasi Moliya Vazirligi",
+      "O‘zbekiston Respublikasi Adliya Vazirligi",
+      "O‘zbekiston Respublikasi Davlat Soliq Qo‘mitasi"
+    ]
+  },
+  {
+    "question": "Quyidagilardan qaysi biri soliq siyosatining huquqiy asosi hisoblanadi?",
+    "right": "O‘zbekiston Respublikasi Soliq kodeksi",
+    "wrongs": [
+      "O‘zbekiston Respublikasining “Davlat byudjeti to‘g‘risida”gi qonuni",
+      "O‘zbekiston Respublikasining Soliq kodeksi",
+      "O‘zbekiston Respublikasining Konstitutsiyasi"
+    ]
+  },
+  {
+    "question": "Quyidagilarning qaysi biri soliq ob’ekti bo‘la oladi",
+    "right": "soliq solinadigan daromad, mol-mulk, yer, tovarlar, xizmatlar, operatsiyalar",
+    "wrongs": [
+      "Korxona va tashkilotlarning smeta rejasi",
+      "Kreditorlik qarzlar",
+      "Byudjet subsidiyalari"
+    ]
+  },
+  {
+    "question": "Soliq imtiyozining turlarini ko‘rsating",
+    "right": "Soliqdan ozod qilish,Soliq stavkasini pasaytirish (preferensiya),Soliq bazasini kamaytirish,Soliq to‘lash muddatini kechiktirish yoki bo‘lib-bo‘lib to‘lash,Soliq summasining bir qismini qaytarish yoki chegirish (kompensatsiya)",
+    "wrongs": [
+      "Butunlay ozod etish, oz muddatga ozod etish",
+      "Vaqtincha, uzoq muddatga, to‘liq.",
+      "Qisqa muddatga, uzoq muddatli, butunlay."
+    ]
+  },
+  {
+    "question": "Soliq siyosatini aniq ilmiy asoslangan holda amalga oshirish g‘oyalari majmuasi ............................... deb ataladi",
+    "right": "Soliq konsepsiyasi",
+    "wrongs": [
+      "Soliq taktikasi",
+      "Soliq strategiyasi",
+      "Soliq strategiyasi va taktikasi"
+    ]
+  },
+  {
+    "question": "Soliq siyosatining strategiyasi deganda nima tushuniladi",
+    "right": "davlatning soliq tizimini boshqarish, soliqlar bilan daromadlarni koʻpaytirish, jamiyatning iqtisodiy rivojlanishini qoʻllab-quvvatlash, ijtimoiy siyosatni amalga oshirish uchun moʻljallangan uzoq muddatli reja va harakatlar majmuasi.",
+    "wrongs": [
+      "Soliq turlari bo‘yicha tushumlarni nazorat qilish tartibi.",
+      "Davlatning qisqa muddatlarga mo‘ljallangan soliq sohasidagi yo‘nalishlar yig‘indisi.",
+      "Soliq sohasida olib borilgan islohotlarning natijalari."
+    ]
+  },
+  {
+    "question": "Soliq tizimining huquqiy asoslari",
+    "right": "BARCHASI",
+    "wrongs": [
+      "Soliq Kodeksi, Davlat soliq xizmati to‘g‘risidagi qonun, maqalliy organlarning qarorlari",
+      "O‘zbekiston Respublikasi Konstitutsiyasi, Soliq Kodeksi, qonun va Farmonlar",
+      "O‘zbekiston Respublikasi Konstitutsiyasi, mahalliy aqamiyatga ega qaror va farmoyishlar"
+    ]
+  },
+  {
+    "question": "Soliq to‘lovchilar tomonidan soliq hisobotlarini taqdim etishning  usullarini belgilang",
+    "right": "ELEKTRON SHAKLDA",
+    "wrongs": [
+      "Pochta aloqasi orqali",
+      "Elektron hujjat aylanishi orqali",
+      "DSI ga bevosita tashrifi orqali"
+    ]
+  },
+  {
+    "question": "Soliq to‘lovchining huquqi – bu…..",
+    "right": "Soliqlarni adolatli to’lashi va soliq organlari bilan muomalada himoyalangan bo’lishi",
+    "wrongs": [
+      "soliq to‘lovchilarning soliqlarni to‘lash jarayonida imtiyoz olishga haqliligidir",
+      "soliq to‘lovchilarning to‘lashi lozim bo‘lgan soliqlarni soliq idoralari tomonidan hisoblab byerilishidir",
+      "soliq to‘lovchilarning hisoblangan soliqlarni bo‘nak tarzida to‘lashi mumkinligidir."
+    ]
+  },
+  {
+    "question": "Soliq tekshiruvlarini o‘tkazish vaqtida mol-mulkni inventarizatsiyadan o‘tkazish qaysi qonun hujjatlariga muvofiq amalga oshiriladi",
+    "right": "Buxgalteriya hisobi to‘g‘risida Moliya vazirligining me’yoriy-huquqiy hujjatlari",
+    "wrongs": [
+      "Soliq maslahati to‘g‘risidagi",
+      "Soliq xizmati to‘g‘risidagi",
+      "Xo‘jalik yurituvchi sub’ektlar faoliyatida davlat nazorati to‘g‘risidagi"
+    ]
+  },
+  {
+    "question": "Soliq xizmati idoralari xodimlari vakolatlari deganda nimani tushunasiz?",
+    "right": "Soliq xizmati idoralari xodimlari vakolatlari — bu ularga qonun hujjatlari asosida berilgan ruxsatlar, huquqlar va majburiyatlar bo‘lib",
+    "wrongs": [
+      "soliq to‘lovchilar faoliyatini tekshirish huquqiga ega ekanligini",
+      "qonun bilan belgilab byerilgan huquqlarini",
+      "soliq to‘lovchilardan soliqlarni undirib olishini"
+    ]
+  },
+  {
+    "question": "Soliqlar byudjetga tushishiga ko‘ra qanday guruhlanadi",
+    "right": "Umumdavlat soliqlari,Mahalliy soliqlar va yig‘imlar",
+    "wrongs": [
+      "Oborotdan, mol-mulkdan va daromaddan olinadigan soliqlar",
+      "Jismoniy va yuridik shaxslardan olinadigan soliqlar",
+      "Egri va to‘g‘ri soliqlar"
+    ]
+  },
+  {
+    "question": "Soliqlarni soliq to‘lovchilar turiga ko‘ra guruhlang",
+    "right": "Yuridik va jismoniy shaxslar",
+    "wrongs": [
+      "Oborotdan, mol-mulkdan va daromaddan olinadigan soliqlar",
+      "Egri va to‘g‘ri soliqlar",
+      "Mahalliy va umumdavlat soliqlar"
+    ]
+  },
+  {
+    "question": "Soliqlarni soliqqa tortish ob’ektiga ko‘ra guruhlang",
+    "right": "Oborotdan, mol-mulkdan va daromaddan olinadigan soliqlar",
+    "wrongs": [
+      "Mahalliy va umumdavlat soliqlari",
+      "Jismoniy va yuridik shaxslardan olinadigan soliqlar.",
+      "Egri va to‘g‘ri soliqlar"
+    ]
+  },
+  {
+    "question": "Soliqlarning tartibga solish funksiyasi nimani anglatadi",
+    "right": "Davlat tomonidan soliqlar orqali iqtisodiyotni boshqarish, rag’batlantirish yoki cheklash vositasi sifatida foydalanish",
+    "wrongs": [
+      "Ishlab chiqarishni rivojlantirishga, moddiy xom ashyo resurslari, shuningdek moliyaviy va mehnat resurslari, jamg‘arilgan mol-mulkdan samarali foydalanishga ta’sir ko‘rsatishini",
+      "Soliqlar yordamida davlatning moliya resurslarini tashkil qilishni",
+      "Soliqlar vositasida shakllangan daromadlar haqida axborot byerishni"
+    ]
+  },
+  {
+    "question": "Soliqqa oid iqtisodiy hodisalarni izohlashga xizmat qiluvshi yaxlit tushunchalar o‘zida nimani aks ettiradi",
+    "right": "Soliq tizimining mohiyati",
+    "wrongs": [
+      "Soliq stavkalarini",
+      "Soliq imtiyozlarini.",
+      "Soliq ko‘rsatkichlarini"
+    ]
+  },
+  {
+    "question": "Soliqlar bo‘yicha boqimandalikni yo‘qotishning so‘nggi chorasi nima",
+    "right": "Mol mulkni undirishga qaratish",
+    "wrongs": [
+      "Boqimanda g‘aznasidan naqd pullarni boqimandalikni tugatish xisob raqamiga ko‘chirish",
+      "korxonaning xisob raqamidan qarz summasini undirib olish (inkassa talabnomasi orqali)",
+      "byudjetga tulovlar intizomini mustahkamlash bo‘yicha qaroriga asosan qarz muddatlarini cho‘zish yoki qarzni qisman bekor qilish"
+    ]
+  },
+  {
+    "question": "Soliqlarni undirish qaysi organlar vakolatiga kiradi",
+    "right": "soliq xizmati organlari, bojxona xizmati organlari, sud organlari",
+    "wrongs": [
+      "Moliya vazirligi, Soliq qo‘mitasi, bojxona qo‘mitasi",
+      "Sud va prokuratura organlari",
+      "Xo‘jalik sudlari"
+    ]
+  },
+  {
+    "question": "Tekshiruv dalolatnomalari qanday qismlardan iborat",
+    "right": "Kirish, tavsif, asosiy va xulosa",
+    "wrongs": [
+      "Asosiy  va yakuniy qism",
+      "tavsif, asosiy va xulosa",
+      "Kirish, tavsif, asosiy va xulosa"
+    ]
+  },
+  {
+    "question": "yuridik manzilgohi o‘zgarganda korxona necha kun ichida soliq idoralarini xabardor qilish kyerak",
+    "right": "10 kun",
+    "wrongs": [
+      "1 oy ichida",
+      "3 kun ichida",
+      "O‘sha kuni"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslardan olinadigan mahalliy soliqlarni hisoblash ma’suliyati kimga yuklatilgan?",
+    "right": "Tuman davlat soliq inspeksiyasi",
+    "wrongs": [
+      "iqtisodiyot bo’limiga",
+      "moliya bo’limiga",
+      "soliq to’lovchi jismoniy shaxsga"
+    ]
+  },
+  {
+    "question": "2021 yilda ijtimoiy soliq stavkasi",
+    "right": "12%, 25%",
+    "wrongs": [
+      "15%, 25%",
+      "12%, 18%",
+      "12%, 24%"
+    ]
+  },
+  {
+    "question": "Qaysi javobda maqsadli jamgarmalarga to‘lovlar ko’rsatilgan?",
+    "right": "Ijtimoiy soliq",
+    "wrongs": [
+      "qo‘shilgan qiymat solig‘i",
+      "davlat bojlari",
+      "yer solig‘i"
+    ]
+  },
+  {
+    "question": "Quyida qayd etilgan soliqlarning qaysi biri mahalliy byudjetga tushadi",
+    "right": "Yer va mol mulk",
+    "wrongs": [
+      "yer osti boyliklaridan foydalanganlik uchun soliq",
+      "yuridik shaxslardan olinadigan foyda soliq",
+      "qo‘shilgan qiymat solig‘i"
+    ]
+  },
+  {
+    "question": "Quyida qayd etilgan soliqlarning qaysi biri umumdavlat solig‘i hisoblanadi",
+    "right": "QQS, daromad solig’i",
+    "wrongs": [
+      "mol-mulk solig‘i",
+      "obodonlashtirish ishlari va infratuzilmani rivojlantirish uchun soliq",
+      "foyda solig‘i"
+    ]
+  },
+  {
+    "question": "Soliq majburiyati",
+    "right": "Soliq to’lovchining soliq qonunchiligiga muvofiq davlat oldida muayyan miqdorda soliqlar va yig'’mlarni belgilangan muddatda to’lash majburiydir",
+    "wrongs": [
+      "Davlat soliq xizmati organlarining soliq to‘g‘risidagi qonun hujjatlariga muvofiq yuzaga keladigan majburiyati",
+      "Yuridik shaxslarning soliq to‘g‘risidagi qonun hujjatlariga muvofiq yuzaga keladigan majburiyati",
+      "Jismoniy shaxslarning soliq to‘lovlari bo‘yicha majburiyati"
+    ]
+  },
+  {
+    "question": "Davlat obligatsiyalari va davlatning boshqa qimmatli kogozlari bo‘yicha dividendlar va foizlar soliqqa tortiladimi?",
+    "right": "Ozod etiladi.",
+    "wrongs": [
+      "soliqqa tortiladi",
+      "imtiyozli stavkalarda tortiladi.",
+      "qisman soliqqa tortiladi"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslar daromadlarini soliqqa tortishda qaysi daromadlar soliqqa tortilmaydi?",
+    "right": "Pensiya, stipendiya, moddiy yordam",
+    "wrongs": [
+      "ish haqi, aliment.",
+      "moddiy yordam, stipendiya",
+      "pensiya, mukofot"
+    ]
+  },
+  {
+    "question": "Qaysi javobda mol-mulk solig‘ining soliqqa tortish ob’yekti berilgan",
+    "right": "Soliqqa tortiladigan mulk",
+    "wrongs": [
+      "pul mablag‘lari",
+      "kapital qo‘yilmalar",
+      "nomoddiy aktivlar."
+    ]
+  },
+  {
+    "question": "QQS to‘lovchining soliq solinadigan bazasiga qanday hollarda tuzatish kiritiladi?",
+    "right": "Majburiyat umid qilib bo’lmaydigan qarzdorlik deb hisobdan chiqarilganda",
+    "wrongs": [
+      "narxlar o‘zgarganda, sotib oluvchi siylovdan (skidkadan) foydalanganda.",
+      "bajarilgan ishlardan, ko‘rsatilgan xizmatlardan voz kechilganda",
+      "tovarlar to‘liq yoki qisman qaytarilganda"
+    ]
+  },
+  {
+    "question": "Korxona uchun soliqqa tortish tizimi va xususiyatlari qaysi meyoriy hujjatda keltirilgan?",
+    "right": "Soliq kodeksi",
+    "wrongs": [
+      "«Buxgaltyeriya hisobi to‘g‘risida» qonunda",
+      "korxona ustavida",
+      "soliq kodeksida."
+    ]
+  },
+  {
+    "question": "Soliq siyosatini amalga oshirishda davlat qanday maqsadlarni ko‘zlaydi",
+    "right": "fiskal, iqtisodiy, ijtimoiy, monetar, nazorat, ekologik maqsad",
+    "wrongs": [
+      "fiskal, iqtisodiy, demografik, ekologik hamda xalqaro maqsad",
+      "fiskal, iqtisodiy, ijtimoiy, monetar, nazorat, ekologik maqsad",
+      "fiskal, iqtisodiy, ijtimoiy, ekologik, monetar, xalqaro maqsad"
+    ]
+  },
+  {
+    "question": "Soliqlarni undirish qaysi organlar vakolatiga kiradi",
+    "right": "soliq xizmati organlari, bojxona xizmati organlari, sud organlari",
+    "wrongs": [
+      "soliq xizmati organlari, bojxona xizmati organlari",
+      "sud va prokuratura organlari",
+      "sud va prokuratura organlari"
+    ]
+  },
+  {
+    "question": "Qaysi satrda soliq elementlari keltirilgan",
+    "right": "Soliq obyekti, soliq bazasi, soliq stavkasi, soliq davri, hisoblab chiqarish tartibi, hisobotni taqdim",
+    "wrongs": [
+      "soliq turlari, soliq imtiyozi, soliq qarzi, STIR, INPS, soliq yuki",
+      "soliq agenti, soliq chegirmasi, soliq stavkasi",
+      "soliq sub’ekti, soliq chegirmasi, soliq stavkasi"
+    ]
+  },
+  {
+    "question": "Soliq stavkasi nimani ifodalaydi",
+    "right": "Soliq bazasining o’lchov birligiga nisbatan hisoblanadigan soliqning foizlardagi yoki Mutlaq summadagi miqdori",
+    "wrongs": [
+      "soliq bazasi (obyekti)ning bir qismini  byudjetga olishn",
+      "soliq imtiyozlari bo‘yicha chegirmalarni",
+      "bir xil tartibda soliq undirishni"
+    ]
+  },
+  {
+    "question": "Soliq va yig‘imlar byudjetga quyidagi ketma-ketlikda hisobga olinadi",
+    "right": "asosiy summa, jarima summalari, hisoblangan penya",
+    "wrongs": [
+      "jarima summalari, asosiy summa, hisoblangan penya",
+      "hisoblangan penya, jarima summalari, asosiy summa",
+      "asosiy summa, jarima summalari, hisoblangan penya"
+    ]
+  },
+  {
+    "question": "Soliq stavkalarini kim tasdiqlaydi",
+    "right": "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+    "wrongs": [
+      "O‘zbekiston Respublikasi Davlat soliq qo‘mitasi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi.",
+      "O‘zbekiston Respublikasi Davlat soliq qo‘mitasi va Moliya vazirligi"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi norezidentlari bo‘lgan yuridik shaxslar qanday manbalaridan soliq to‘laydila",
+    "right": "O‘zbekiston Respublikasidagi faoliyati manbalaridan",
+    "wrongs": [
+      "O‘zbekiston Respublikasidan tashqaridagi faoliyatlari manbalaridan",
+      "O‘zbekiston Respublikasidagi va undan tashqaridagi faoliyatlari manbalaridan",
+      "soliq to‘lovchining hohishiga ko‘ra to‘lanadi"
+    ]
+  },
+  {
+    "question": "Yuridik shaxslar soliqlarni qanday shaklda to‘laydilar",
+    "right": "Naqd pulsiz shaklda",
+    "wrongs": [
+      "naqd pul ko’chirish shaklida",
+      "ayrim hollarda har ikkalasidan ham foydalanish mumkin",
+      "natura shaklida"
+    ]
+  },
+  {
+    "question": "Davlatlarda byudjet daromadining asosiy manbai nima hisoblanadi",
+    "right": "Soliqlar, jarimalar va tushimlar",
+    "wrongs": [
+      "davlat mulkini sotishdan tushumlar",
+      "soliqsiz to‘lovlar",
+      "Davlat qimmatli qog‘ozlarini joylashtirishdan daromadlar"
+    ]
+  },
+  {
+    "question": "Soliq munosabati sub’ektlari",
+    "right": "Soliq to’lovchilar, soliq agentlari, vakolatli organlar",
+    "wrongs": [
+      "moliya vazirligi, soliq qo‘mitasi",
+      "yuridik va jismoniy shaxslar",
+      "davlat va soliq organlari"
+    ]
+  },
+  {
+    "question": "Soliqlarni undirish qaysi organ vakolatiga kiradi",
+    "right": "soliq xizmati, bojxona xizmati, sud",
+    "wrongs": [
+      "Moliya vazirligi, soliq xizmati, bojxona xizmati",
+      "Sud va prokuratura organlari",
+      "Adliya organlari"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslar tomonidan to’lanadigan mahalliy soliqlar tarkibi qaysi javobda to’g’ri ko’rsatilgan?",
+    "right": "Yer va mol-mulk",
+    "wrongs": [
+      "jismoniy shaxslardan olinadigan daromad solig’i, mol-mulk solig’i",
+      "jismoniy shaxslardan olinadigan yer solig’i, jismoniy shaxslardan olinadigan daromad solig’i",
+      "Jismoniy shaxslar tomonidan to’lanadigan mahalliy soliqlar tarkibi qaysi javobda to’g’ri ko’rsatilgan?"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslar mol-mulk solig‘ini qaysi muddatlarda to‘laydilar.",
+    "right": "15 aprel, 15 oktabr",
+    "wrongs": [
+      "15 iyun va 15 dekabrga qadar",
+      "15 yanvarga qadar",
+      "15 noyabrga qadar"
+    ]
+  },
+  {
+    "question": "Soliq imtiyozlarini qanday guruhlash mumkin",
+    "right": "barcha javoblar to‘g‘ri",
+    "wrongs": [
+      "doimiy yoki vaqtinchalik",
+      "iqtisodiy xaraktyerdagi imtiyozlar yoki ijtimoiy xaraktyerdagi imtiyozlar",
+      "barcha javoblar to‘g‘ri"
+    ]
+  },
+  {
+    "question": "Mohiyati  bo‘yicha soliq imtiyozi guruhini ko‘rsating",
+    "right": "butunlay, vaqtinchalik, qisman",
+    "wrongs": [
+      "umumiy va alohida",
+      "butunlay, vaqtinchalik, qisman",
+      "qisqa muddatga, uzoq muddatli, butunlay"
+    ]
+  },
+  {
+    "question": "“Dunyoda faqat o‘lim va soliqlardan qutulib bo‘lmaydi” jumlasi kimga mansub”",
+    "right": "Benjamin Franklin",
+    "wrongs": [
+      "R.Reygan",
+      "J.Keyns",
+      "S.Sismondi"
+    ]
+  },
+  {
+    "question": "“Fuqarolar qonun bilan belgilangan soliqlar va maqalliy yiqimlarni to‘lashga majburdirlar” bu misralar qayerda qayd etilgan",
+    "right": "Konstitutsiyada",
+    "wrongs": [
+      "Soliq kodeksi",
+      "Davlat soliq xizmati to‘g‘risida qonun",
+      "Mehnat kodeksi"
+    ]
+  },
+  {
+    "question": "“Soliq” tushunchasiga ta’rif bering",
+    "right": "Soliq deganda davlat byudjetiga undiriluvshi majburiy to‘lov tushuniladi",
+    "wrongs": [
+      "Yuridik shaxslar tomonidan byudjetga undiriladigan to‘lovlar tushuniladi",
+      "Jismoniy shaxslar tomonidan byudjetga to‘lanadigan majburiy to‘lovlar tushuniladi",
+      "Soliq deganda davlat byudjetiga undiriluvshi majburiy to‘lov tushuniladi"
+    ]
+  },
+  {
+    "question": "Bir xil mohiyatga ega bo‘lgan va markazlashgan pul fondini tashkil etadigan soliq, yig‘im, boj va boshqa majburiy to‘lovlarning yig‘indisi – bu ... deyiladi",
+    "right": "Soliq tizimi",
+    "wrongs": [
+      "Soliq siyosati",
+      "Soliq strategiyasi",
+      "Soliq taktikasi"
+    ]
+  },
+  {
+    "question": "Davlat soliq qo‘mitasi tomonidan soliq to‘lovchilarning identifikatsiya raqamlarini (STIR) berish va qo‘llash tizimi qachon joriy etildi?",
+    "right": "1997 yil 1 aprel",
+    "wrongs": [
+      "1994 yil 1yanvar",
+      "1992 yil 1 mart",
+      "1998 yil 1yanvar"
+    ]
+  },
+  {
+    "question": "Davlat soliq xizmati organlari mansabdor shaxslarining maxsus unvonlari qaysi me’yoriy hujjatda keltirilgan",
+    "right": "O‘zbekiston Respublikasining “Soliq xizmati to‘g‘risida”gi Qonunida",
+    "wrongs": [
+      "O‘zbekiston Respublikasining Soliq kodeksida",
+      "O‘zbekiston Respublikasining “Soliq maslahati to‘g‘risida”gi Qonunida",
+      "O‘zbekiston Respublikasining Konstitutsiyasi"
+    ]
+  },
+  {
+    "question": "Davlatning muayyan davrda aniq maqsadlarga qaratilgan soliq sohasidagi faoliyati - ... deyiladi",
+    "right": "Soliq siyosati",
+    "wrongs": [
+      "Soliq tizimi",
+      "Soliq strategiyasi",
+      "Soliq taktikasi"
+    ]
+  },
+  {
+    "question": "Davo qilishning umumiy muddati qancha",
+    "right": "3 yil",
+    "wrongs": [
+      "4 yil",
+      "2 yi",
+      "1 yil"
+    ]
+  },
+  {
+    "question": "Iqtisodiyotni soliqlar vositasida tartibga solishda sud hokimiyatining roli nimadan iborat?",
+    "right": "Soliqlarni undiradi",
+    "wrongs": [
+      "Soliqlarni undiradi",
+      "Soliq imtiyozlarini belgilaydi",
+      "Soliqlarni joriy etadi"
+    ]
+  },
+  {
+    "question": "Korxonalar foydasidan olinadigan soliqlar qaysi qatorda to‘g‘ri keltirilgan",
+    "right": "Foyda solig’i",
+    "wrongs": [
+      "Mol-mulk solig‘i, yer solig‘i, suv resurslaridan foydalanganlik uchun soliq, yer osti boyliklaridan foydalanganlik uchun soliq va boshqalar",
+      "Pensiya fondiga ajratmalar, kasaba uyushmalari fedyeratsiyasiga ajratmalar, bandlik fondiga ajratmalar va boshqalar",
+      "QQS, aksiz solig‘i, jismoniy shaxslardan transport vositalariga benzin, dizel yoqilg‘isi va suyultirilgan gaz ishlatganlik uchun olinadigan soliq"
+    ]
+  },
+  {
+    "question": "Naqd pul tushumlari kelib tushishining xronometraji natijasi soliq to‘lovchini javobgarlikka tortish uchun asos bo‘la oladimi",
+    "right": "Asos bo’la olmaydi",
+    "wrongs": [
+      "Soliq to’lovchilarga  bog‘liq",
+      "Soliq idorasi munosabatiga bog‘liq",
+      "Sud qaroriga bog‘liq"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Prezidentining “Respublika soliq organlari tizimini yanada modyernizatsiya qilish chora-tadbirlari to‘g‘risida”gi PQ-1257-sonli qarori qachon qabul qilingan?",
+    "right": "2010-yil 8‑yanvarda",
+    "wrongs": [
+      "2001 yil 15 iyul",
+      "2007 yil 25 dekabr.",
+      "1997 yil 24 aprel"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi soliq qonunchiligida keltirilgan soliq prinsiplari",
+    "right": "Qonuniylik, aniqlik, oshkoralik, tenglik, xolislik, rag’batlantirish, majburiylik, soliq sirlarini saqlash, soliq yukining asosliligi, bir martalik soliq solish",
+    "wrongs": [
+      "Majburiylik, qonun oldida tenglik, pul mablag‘larining yerkin harakatini cheklamasligi, hamma daromadlarni soliqqa tortish, ijtimoiy adolat tamoyili.",
+      "Oddiylik va xolislik, majburiylik, qonun oldida tenglik, pul mablag‘larining yerkin harakatini cheklamasligi, hamma daromadlarni soliqqa tortish, ijtimoiy adolat tamoyili",
+      "Tadbirkorlik va investitsiyalarni rag‘batlantirish, hamma daromadlarni soliqqa tortish."
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasining “Davlat Soliq xizmati to‘g‘risida”gi Qonuni necha moddadan iborat",
+    "right": "17 moddadan",
+    "wrongs": [
+      "14 moddadan",
+      "12 moddadan",
+      "21 moddadan"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasining amaldagi Soliq kodeksi qachon qabul qilingan",
+    "right": "2007 yil 25  dekabr",
+    "wrongs": [
+      "2001 yil 1 yanvar",
+      "2005 yil 20 iyun",
+      "2007 yil 25  dekabr"
+    ]
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Soliq kodeksi quyidagilarning qaysi birining huquqlarini, majburiyatlarini, vazifalarini belgilaydi",
+    "right": "Soliq to‘lovchilar,Davlat soliq xizmati organlari,Soliq agentlari",
+    "wrongs": [
+      "Chet ellik yuridik va jismoniy shaxslarning",
+      "Soliq organlarining",
+      "Faqat yuridik shaxslaring"
+    ]
+  },
+  {
+    "question": "Qaysi qatorda soliq elementlari to‘liq aks ettirilgan",
+    "right": "Soliq obyekti, soliq bazasi, soliq stavkasi, soliq davri, hisoblab chiqarish tartibi, hisobotni taqdim",
+    "wrongs": [
+      "Soliq solinadigan baza, stavka, hisoblab chiqarish tartibi, soliq davri, soliq hisobotini taqdim etish tartibi, to‘lash tartibi",
+      "Soliq stavka, hisoblab chiqarish tartibi, soliq davri, soliq hisobotini taqdim etish tartibi.",
+      "Soliq  stavkasi, soliq davri, soliq hisobotini taqdim etish tartibi"
+    ]
+  },
+  {
+    "question": "Qaysi soliq turlari stavkalari soliq to‘lovchilarning eksport salohiyatiga ko‘ra tabaqalashtirilgan",
+    "right": "Foyda solig‘I,yer solig‘i",
+    "wrongs": [
+      "yer solig‘i va mol-mulk solig‘i",
+      "Daromad solig‘i va yer solig‘",
+      "Suv resurslaridan foydalanganlik uchun soliq"
+    ]
+  },
+  {
+    "question": "Qaysi vakolatli organ soliq turlarini joriy etish huquqiga ega",
+    "right": "O‘zbekiston Respublikasi Oliy Majlisi (parlament)",
+    "wrongs": [
+      "O‘zbekiston Respublikasi Moliya Vazirligi",
+      "O‘zbekiston Respublikasi Adliya Vazirligi",
+      "O‘zbekiston Respublikasi Davlat Soliq Qo‘mitasi"
+    ]
+  },
+  {
+    "question": "Quyidagilardan qaysi biri soliq siyosatining huquqiy asosi hisoblanadi?",
+    "right": "Quyidagilardan qaysi biri soliq siyosatining huquqiy asosi hisoblanadi?",
+    "wrongs": [
+      "O‘zbekiston Respublikasining “Davlat byudjeti to‘g‘risida”gi qonuni",
+      "O‘zbekiston Respublikasining Soliq kodeksi",
+      "O‘zbekiston Respublikasining Konstitutsiyasi"
+    ]
+  },
+  {
+    "question": "Quyidagilarning qaysi biri soliq ob’ekti bo‘la oladi",
+    "right": "soliq solinadigan daromad, mol-mulk, yer, tovarlar, xizmatlar, operatsiyalar",
+    "wrongs": [
+      "Korxona va tashkilotlarning smeta rejasi",
+      "Kreditorlik qarzlar",
+      "Byudjet subsidiyalari"
+    ]
+  },
+  {
+    "question": "Soliq imtiyozining turlarini ko‘rsating",
+    "right": "Soliqdan ozod qilish,Soliq stavkasini pasaytirish (preferensiya),Soliq bazasini kamaytirish,Soliq to‘lash muddatini kechiktirish yoki bo‘lib-bo‘lib to‘lash,Soliq summasining bir qismini qaytarish yoki chegirish (kompensatsiya)",
+    "wrongs": [
+      "Butunlay ozod etish, oz muddatga ozod etish",
+      "Vaqtincha, uzoq muddatga, to‘liq.",
+      "Qisqa muddatga, uzoq muddatli, butunlay."
+    ]
+  },
+  {
+    "question": "Soliq siyosatini aniq ilmiy asoslangan holda amalga oshirish g‘oyalari majmuasi ............................... deb ataladi",
+    "right": "Soliq konsepsiyasi",
+    "wrongs": [
+      "Soliq taktikasi",
+      "Soliq strategiyasi",
+      "Soliq strategiyasi va taktikasi"
+    ]
+  },
+  {
+    "question": "Soliq siyosatining strategiyasi deganda nima tushuniladi",
+    "right": "davlatning soliq tizimini boshqarish, soliqlar bilan daromadlarni koʻpaytirish, jamiyatning iqtisodiy rivojlanishini qoʻllab-quvvatlash, ijtimoiy siyosatni amalga oshirish uchun moʻljallangan uzoq muddatli reja va harakatlar majmuasi.",
+    "wrongs": [
+      "Soliq turlari bo‘yicha tushumlarni nazorat qilish tartibi.",
+      "Davlatning qisqa muddatlarga mo‘ljallangan soliq sohasidagi yo‘nalishlar yig‘indisi.",
+      "Soliq sohasida olib borilgan islohotlarning natijalari."
+    ]
+  },
+  {
+    "question": "Soliq tizimining huquqiy asoslari",
+    "right": "barchasi",
+    "wrongs": [
+      "Soliq Kodeksi, Davlat soliq xizmati to‘g‘risidagi qonun, maqalliy organlarning qarorlari",
+      "O‘zbekiston Respublikasi Konstitutsiyasi, Soliq Kodeksi, qonun va Farmonlar",
+      "O‘zbekiston Respublikasi Konstitutsiyasi, mahalliy aqamiyatga ega qaror va farmoyishlar"
+    ]
+  },
+  {
+    "question": "Soliq to‘lovchilar tomonidan soliq hisobotlarini taqdim etishning  usullarini belgilang",
+    "right": "Elektron shaklda",
+    "wrongs": [
+      "Pochta aloqasi orqali",
+      "Elektron hujjat aylanishi orqali",
+      "DSI ga bevosita tashrifi orqali"
+    ]
+  },
+  {
+    "question": "Soliq to‘lovchining huquqi – bu…..",
+    "right": "Soliqlarni adolatli to’lashi va soliq organlari bilan muomalada himoyalangan bo’lishi",
+    "wrongs": [
+      "soliq to‘lovchilarning soliqlarni to‘lash jarayonida imtiyoz olishga haqliligidir",
+      "soliq to‘lovchilarning to‘lashi lozim bo‘lgan soliqlarni soliq idoralari tomonidan hisoblab byerilishidir",
+      "soliq to‘lovchilarning hisoblangan soliqlarni bo‘nak tarzida to‘lashi mumkinligidir."
+    ]
+  },
+  {
+    "question": "Soliq tekshiruvlarini o‘tkazish vaqtida mol-mulkni inventarizatsiyadan o‘tkazish qaysi qonun hujjatlariga muvofiq amalga oshiriladi",
+    "right": "Buxgalteriya hisobi to‘g‘risida Moliya vazirligining me’yoriy-huquqiy hujjatlari",
+    "wrongs": [
+      "Soliq maslahati to‘g‘risidagi",
+      "Soliq xizmati to‘g‘risidagi",
+      "Xo‘jalik yurituvchi sub’ektlar faoliyatida davlat nazorati to‘g‘risidagi"
+    ]
+  },
+  {
+    "question": "Soliq xizmati idoralari xodimlari vakolatlari deganda nimani tushunasiz?",
+    "right": "Soliq xizmati idoralari xodimlari vakolatlari — bu ularga qonun hujjatlari asosida berilgan ruxsatlar, huquqlar va majburiyatlar bo‘lib",
+    "wrongs": [
+      "soliq to‘lovchilar faoliyatini tekshirish huquqiga ega ekanligini",
+      "qonun bilan belgilab byerilgan huquqlarini",
+      "soliq to‘lovchilardan soliqlarni undirib olishini"
+    ]
+  },
+  {
+    "question": "Soliqlar byudjetga tushishiga ko‘ra qanday guruhlanadi",
+    "right": "Umumdavlat soliqlari,Mahalliy soliqlar va yig‘imlar",
+    "wrongs": [
+      "Oborotdan, mol-mulkdan va daromaddan olinadigan soliqlar",
+      "Jismoniy va yuridik shaxslardan olinadigan soliqlar",
+      "Egri va to‘g‘ri soliqlar"
+    ]
+  },
+  {
+    "question": "Soliqlarni soliq to‘lovchilar turiga ko‘ra guruhlang",
+    "right": "Yuridik va jismoniy shaxslar",
+    "wrongs": [
+      "Oborotdan, mol-mulkdan va daromaddan olinadigan soliqlar",
+      "Egri va to‘g‘ri soliqlar",
+      "Mahalliy va umumdavlat soliqlar"
+    ]
+  },
+  {
+    "question": "Soliqlarni soliqqa tortish ob’ektiga ko‘ra guruhlang",
+    "right": "Oborotdan, mol-mulkdan va daromaddan olinadigan soliqlar",
+    "wrongs": [
+      "Mahalliy va umumdavlat soliqlari",
+      "Jismoniy va yuridik shaxslardan olinadigan soliqlar.",
+      "Egri va to‘g‘ri soliqlar"
+    ]
+  },
+  {
+    "question": "Soliqlarning tartibga solish funksiyasi nimani anglatadi",
+    "right": "Davlat tomonidan soliqlar orqali iqtisodiyotni boshqarish, rag’batlantirish yoki cheklash vositasi sifatida foydalanish",
+    "wrongs": [
+      "Ishlab chiqarishni rivojlantirishga, moddiy xom ashyo resurslari, shuningdek moliyaviy va mehnat resurslari, jamg‘arilgan mol-mulkdan samarali foydalanishga ta’sir ko‘rsatishini",
+      "Soliqlar yordamida davlatning moliya resurslarini tashkil qilishni",
+      "Soliqlar vositasida shakllangan daromadlar haqida axborot byerishni"
+    ]
+  },
+  {
+    "question": "Soliqqa oid iqtisodiy hodisalarni izohlashga xizmat qiluvshi yaxlit tushunchalar o‘zida nimani aks ettiradi",
+    "right": "Soliq tizimining mohiyati",
+    "wrongs": [
+      "Soliq stavkalarini",
+      "Soliq imtiyozlarini.",
+      "Soliq ko‘rsatkichlarini"
+    ]
+  },
+  {
+    "question": "Soliqlar bo‘yicha boqimandalikni yo‘qotishning so‘nggi chorasi nima",
+    "right": "Mol mulkni undirishga qaratish",
+    "wrongs": [
+      "Boqimanda g‘aznasidan naqd pullarni boqimandalikni tugatish xisob raqamiga ko‘chirish",
+      "korxonaning xisob raqamidan qarz summasini undirib olish (inkassa talabnomasi orqali)",
+      "byudjetga tulovlar intizomini mustahkamlash bo‘yicha qaroriga asosan qarz muddatlarini cho‘zish yoki qarzni qisman bekor qilish"
+    ]
+  },
+  {
+    "question": "Soliqlarni undirish qaysi organlar vakolatiga kiradi",
+    "right": "soliq xizmati organlari, bojxona xizmati organlari, sud organlari",
+    "wrongs": [
+      "Moliya vazirligi, Soliq qo‘mitasi, bojxona qo‘mitasi",
+      "Sud va prokuratura organlari",
+      "Xo‘jalik sudlari"
+    ]
+  },
+  {
+    "question": "Tekshiruv dalolatnomalari qanday qismlardan iborat",
+    "right": "Kirish, tavsif, asosiy va xulosa",
+    "wrongs": [
+      "Asosiy  va yakuniy qism",
+      "tavsif, asosiy va xulosa",
+      "Kirish, tavsif, asosiy va xulosa"
+    ]
+  },
+  {
+    "question": "yuridik manzilgohi o‘zgarganda korxona necha kun ichida soliq idoralarini xabardor qilish kyerak",
+    "right": "10 kun",
+    "wrongs": [
+      "1 oy ichida",
+      "3 kun ichida",
+      "O‘sha kuni"
+    ]
+  },
+  {
+    "question": "Jismoniy shaxslardan olinadigan mahalliy soliqlarni hisoblash ma’suliyati kimga yuklatilgan?",
+    "right": "Tuman davlat soliq inspeksiyasi",
+    "wrongs": [
+      "iqtisodiyot bo’limiga",
+      "moliya bo’limiga",
+      "soliq to’lovchi jismoniy shaxsga"
+    ]
+  }
+]
